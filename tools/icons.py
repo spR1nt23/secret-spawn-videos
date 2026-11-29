@@ -626,6 +626,61 @@ def house(size):
 ICONS.update(blocks=blocks, house=house)
 
 
+def gift(size):
+    im, d = _canvas()
+    # wrapped present with ribbon (advent calendar / holiday rewards)
+    rrect(d, [80, 220, 432, 450], 16, (240, 70, 80))
+    rrect(d, [60, 160, 452, 240], 16, (250, 95, 105))
+    rrect(d, [226, 160, 286, 450], 6, (255, 210, 70), w=10)
+    ell(d, [150, 70, 256, 170], (255, 210, 70), w=12)
+    ell(d, [256, 70, 362, 170], (255, 210, 70), w=12)
+    ell(d, [230, 130, 282, 182], (255, 190, 40), w=10)
+    return _fin(im, size)
+
+
+def snowflake(size):
+    im, d = _canvas()
+    # six-armed snowflake (winter events)
+    c = 256
+    for k in range(6):
+        a = math.pi / 3 * k
+        ex, ey = c + 200 * math.cos(a), c + 200 * math.sin(a)
+        d.line(P([(c, c), (ex, ey)]), fill=OUT, width=44 * S)
+        d.line(P([(c, c), (ex, ey)]), fill=(170, 225, 255), width=22 * S)
+        for t, ln in [(0.62, 70)]:
+            mx, my = c + 200 * t * math.cos(a), c + 200 * t * math.sin(a)
+            for s in (-1, 1):
+                b = a + s * math.pi / 4
+                fx, fy = mx + ln * math.cos(b), my + ln * math.sin(b)
+                d.line(P([(mx, my), (fx, fy)]), fill=OUT, width=34 * S)
+                d.line(P([(mx, my), (fx, fy)]), fill=(170, 225, 255), width=14 * S)
+    ell(d, [206, 206, 306, 306], (235, 248, 255), w=12)
+    return _fin(im, size)
+
+
+def racket(size):
+    im, d = _canvas()
+    # paddle racket with ball (racket sports games)
+    poly(d, [(200, 270), (260, 330), (170, 480), (110, 420)], (150, 95, 60))
+    ell(d, [170, 60, 440, 330], (240, 70, 80))
+    ell(d, [215, 105, 395, 285], (250, 110, 115), w=8)
+    ell(d, [60, 90, 150, 180], (255, 230, 90), w=12)
+    return _fin(im, size)
+
+
+def friends(size):
+    im, d = _canvas()
+    # two simple round-head figures side by side (friends / social features)
+    rrect(d, [60, 300, 260, 470], 90, (120, 200, 255))
+    ell(d, [100, 140, 220, 260], (255, 220, 170))
+    rrect(d, [252, 280, 452, 470], 90, (255, 196, 46))
+    ell(d, [292, 110, 412, 230], (255, 220, 170))
+    return _fin(im, size)
+
+
+ICONS.update(gift=gift, snowflake=snowflake, racket=racket, friends=friends)
+
+
 if __name__ == '__main__':
     rows = (len(ICONS) + 6) // 7
     sheet = Image.new('RGBA', (300 * 7, 300 * rows), (60, 40, 90, 255))

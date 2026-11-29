@@ -290,3 +290,16 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikonlar: `blocks`, `house`
 - Takip adayları: Grow a Garden haftalık güncelleme (28 Kas 21:30 UTC; içerik bilinmiyor), Creator Updates 23 Kas oyun içi/sunucu içi arkadaş listesi API'leri, Uproot `FROZENTUNDRA` (oyun sayfasında yok, çelişkili), Overflow `BUGFIXES67` (ödül çelişkili), TRENCH DECAY `THANKFULRUSSIANTURKEY` (tek kaynak), AIMBLOX `THANKSGIVING2026` (tek tracker), Tavern Town / Aero kodları (tek kaynak), Kick a Lucky Block Great Feast (21 Kas)
 - Not: devforum, create.roblox.com, playadopt.me, progameguides, fandom, tubefilter, gamezebo bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target, python3.13) ile yapıldı
+
+## 2026-11-30
+- Fisch Minor Update (28 Kas; Fischgiving'den farklı açı): Advent Calendar zamanlayıcısı başladı, takvim 1 Ara'da açılıyor (2026 günlük ödülleri duyurulmadı, verilmedi); Black Fairy + Record Breaker masteries; çantada rod sabitleme (pin, en yüksek sıralama önceliği); Shark Shop'ta Riskometer 9000 (verilmedi)
+- Welcome to Bloxburg Winter sezonu (1.45.0; 26 Kas 13:00 UTC = 08:00 ET → 11 Oca 09:00 UTC = 04:00 ET; resmi Roblox etkinlik sayfası): yeni Skating Spotlight mini oyunu, kar fırtınalarında Snow Plowing ekstra para, kış eşyaları geri döndü (Winter Carriage sadece fan wiki, verilmedi)
+- Studio/creator: [Full Release] arkadaş listesi API'leri (Creator Updates 23 Kas): Player:GetFriendsInServerAsync, Player:GetFriendsInUniverseAsync (başka oyundaki arkadaşlar dahil değil) (sadece uzun)
+- Kodlar:
+  - Overflow `THEUNDERTOW` (50 Roll + 25 Race Reroll + 2x Mastery; 28 Kas boss güncellemesi, DevForum güncelleme günlüğünde)
+  - Racket Rivals `TURKEY` (750 Yen), `TOYS` (750 Yen; sadece uzun)
+  - Survive Your Ideas `CHRISTMASSOON` (5 Lucky Spins; TechBasket "muhtemelen süresi doldu" diyor, diğerleri aktif)
+- Liste: Fischgiving bitişi + Fisch Advent Calendar 1 Ara, Pass Free Trials 2 Ara, Incubator 7 Ara, Bloxburg Winter bitişi 11 Oca
+- Yeni ikonlar: `gift`, `snowflake`, `racket`, `friends`
+- Takip adayları: Overflow `4000LIKES` (ödül çelişkili), Racket Rivals `THANKYOU`/`SCENT`/`DELICIOUS`, Breach the Bastion `WINTERFEST`, Chase a Storm `20K`, Vox Seas `200KLIKES`, Hunty Zombie `PeakHK!`/`THANKSGIVING!`, Cave Casualties `TRAITSTIME`/`OVERHAUL`/`LAIRLAIR`, Fisch `SCARLET`/`CARBON` (eski kodlar), Shoot Arrows for Animals kış etkinliği (5 Ara'ya kadar, tek kaynak), Roblox platform kış etkinliği (duyurulmadı; "WinterFest 2026" iddiası resmi değil), Beesmas 2026 (tarih yok), 99 Nights yeni kod yok
+- Not: devforum, create.roblox.com, sportskeeda bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı
