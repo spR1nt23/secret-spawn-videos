@@ -681,6 +681,48 @@ def friends(size):
 ICONS.update(gift=gift, snowflake=snowflake, racket=racket, friends=friends)
 
 
+def music(size):
+    im, d = _canvas()
+    # double music note (concerts / music events)
+    rrect(d, [180, 70, 430, 140], 10, (180, 120, 255))
+    rrect(d, [180, 70, 228, 380], 8, (180, 120, 255))
+    rrect(d, [382, 70, 430, 330], 8, (180, 120, 255))
+    ell(d, [70, 320, 230, 450], (255, 110, 170))
+    ell(d, [272, 270, 432, 400], (255, 110, 170))
+    return _fin(im, size)
+
+
+def ticket(size):
+    im, d = _canvas()
+    # event ticket with punched notches and a star (concert passes)
+    poly(d, [(50, 150), (462, 150), (462, 220), (430, 256), (462, 292), (462, 362),
+             (50, 362), (50, 292), (82, 256), (50, 220)], (255, 196, 46))
+    d.line(P([(330, 170), (330, 342)]), fill=OUT, width=10 * S)
+    cx, cy, R, r = 200, 256, 70, 30
+    pts = []
+    for k in range(10):
+        a = -math.pi / 2 + k * math.pi / 5
+        rad = R if k % 2 == 0 else r
+        pts.append((cx + rad * math.cos(a), cy + rad * math.sin(a)))
+    poly(d, pts, (255, 110, 90), w=10)
+    return _fin(im, size)
+
+
+def temple(size):
+    im, d = _canvas()
+    # stepped temple with a dark eclipse disc above (dungeons)
+    ell(d, [186, 30, 326, 170], (255, 210, 70))
+    ell(d, [214, 40, 336, 162], (60, 40, 90), w=8)
+    rrect(d, [60, 390, 452, 470], 8, (150, 140, 170))
+    rrect(d, [110, 310, 402, 395], 8, (175, 165, 195))
+    rrect(d, [160, 230, 352, 315], 8, (200, 190, 220))
+    rrect(d, [220, 400, 292, 470], 30, (40, 30, 60), w=10)
+    return _fin(im, size)
+
+
+ICONS.update(music=music, ticket=ticket, temple=temple)
+
+
 if __name__ == '__main__':
     rows = (len(ICONS) + 6) // 7
     sheet = Image.new('RGBA', (300 * 7, 300 * rows), (60, 40, 90, 255))

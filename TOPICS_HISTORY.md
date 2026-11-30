@@ -303,3 +303,16 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikonlar: `gift`, `snowflake`, `racket`, `friends`
 - Takip adayları: Overflow `4000LIKES` (ödül çelişkili), Racket Rivals `THANKYOU`/`SCENT`/`DELICIOUS`, Breach the Bastion `WINTERFEST`, Chase a Storm `20K`, Vox Seas `200KLIKES`, Hunty Zombie `PeakHK!`/`THANKSGIVING!`, Cave Casualties `TRAITSTIME`/`OVERHAUL`/`LAIRLAIR`, Fisch `SCARLET`/`CARBON` (eski kodlar), Shoot Arrows for Animals kış etkinliği (5 Ara'ya kadar, tek kaynak), Roblox platform kış etkinliği (duyurulmadı; "WinterFest 2026" iddiası resmi değil), Beesmas 2026 (tarih yok), 99 Nights yeni kod yok
 - Not: devforum, create.roblox.com, sportskeeda bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı
+
+## 2026-12-01
+- Sol's RNG x Ado "Ado's TAKEOVER" (canlı 28 Kas → 23 Oca): 4 oyun içi konser iki Cumartesi'de bir (28 Kas, 12 Ara, 26 Ara, 9 Oca; 08:10 UTC = 03:10 ET, rehberlere göre), 5 sınırlı Ado aurası (Usseewa, Show, Odo, Vivarium, Monstruo; normal rolldan çıkmıyor, konserlere bağlı), Concert Ticket x1.2 / VIP Ticket x1.5 Total Luck + x2 Ado aura şansı (Lime görevleri, Season X Pass, Robux paketleri)
+- The Forge [SKILLS] Skills & Dungeons güncellemesi (resmi Roblox etkinlik sayfası, 28 Kas 13:00 ET): Eclipse Temple zindanı (4 zorluk kademesi, boss'lar), Weapon Mastery ile yeni skill'ler, yeni aksesuarlar (başarımlar yeniden yapıldı; verilmedi)
+- Pass Free Trials (takip): oyunculara 2 Ara'da açılıyor; tek oturum, pass başına 1 deneme (sadece uzun)
+- Kodlar:
+  - Sol's RNG `AdominAbuse` (3 Miracle Roses), `AdosTAKEOVER` (Ado's TAKEOVER Package I Voucher; sadece uzun)
+  - The Forge `FORGEANNIVERSARY` (Reroll; miktar kaynağa göre 15–20 + molds), `DUNGEONSHOTFIX`, `MASTERY` (Reroll; sadece uzun)
+  - Blue Lock Rivals `BIGQOL` (7 Lucky Spins + 5 Lucky Flows; bir kaynağa göre level 10 + grup şart), `CHRISTMASSOON` (5 Lucky Spins; sadece uzun)
+- Liste: Pass Free Trials 2 Ara, Adopt Me Christmas güncellemesi 5 Ara (12:00 ET; iki üçüncü taraf kaynak), Incubator 7 Ara, Sol's RNG 2. Ado konseri 12 Ara
+- Yeni ikonlar: `music`, `ticket`, `temple`
+- Takip adayları: Adopt Me Christmas 5 Ara (resmi duyuru görülmedi), Command An Army kış etkinliği (28 Kas–5 Ara, içerik doğrulanmadı), BedWars Advent Calendar 4 Ara ve Fischmas 2026 tarihi (doğrulanamadı), "The Festive" platform etkinliği (sadece X söylentisi), Overflow 28 Kas sunucu tarayıcısı değişiklikleri, Blue Lock Rivals `ASSISTREWORK`, Do Not Stop (yeni kod yok), Steal An Egg kış etkinliği (28 Kas, detay yok)
+- Not: sportskeeda, roonby, 9to5gaming, newgame.co.jp bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) ile yapıldı
