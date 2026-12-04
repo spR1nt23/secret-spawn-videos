@@ -316,3 +316,16 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikonlar: `music`, `ticket`, `temple`
 - Takip adayları: Adopt Me Christmas 5 Ara (resmi duyuru görülmedi), Command An Army kış etkinliği (28 Kas–5 Ara, içerik doğrulanmadı), BedWars Advent Calendar 4 Ara ve Fischmas 2026 tarihi (doğrulanamadı), "The Festive" platform etkinliği (sadece X söylentisi), Overflow 28 Kas sunucu tarayıcısı değişiklikleri, Blue Lock Rivals `ASSISTREWORK`, Do Not Stop (yeni kod yok), Steal An Egg kış etkinliği (28 Kas, detay yok)
 - Not: sportskeeda, roonby, 9to5gaming, newgame.co.jp bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) ile yapıldı
+
+## 2026-12-05
+- Adopt Me Christmas güncellemesi (takip; resmi Roblox etkinlik sayfası "ADOPT ME XMAS UPDATE!": 5 Ara 12:05 PM ET → 11 Ara = 1. hafta; Admin Abuse 12:00 PM ET üçüncü taraf kaynaklara göre): Gingerbread toplama, yeni minigame'ler, yeni pet ve eşyalar (pet adları açıklanmadı, verilmedi; Advent Calendar 1–25 Ara tek kaynak, verilmedi)
+- Web Play public beta (takip; DevForum Announcements "Web Play Public Beta Now Rolling Out", 1 Ara): Chrome'da Windows/Mac/Android'de "Play in browser" butonu, hesaplara kademeli + minimum cihaz şartı; iPhone yok; sesli sohbet, haptik, oyun içi video ve video reklamları kapalı; diğer tarayıcılar önümüzdeki aylarda
+- Plus Days 3–7 Ara (DevForum "Introducing Plus Days: December 3-7"): 7 günden eski hesaplar ödeme bilgisi olmadan ücretsiz Roblox Plus'a katılabiliyor; Robux alımlarında %10 indirim (yaratıcı tam fiyat alıyor), ücretsiz private server, profil çerçeve/temaları; Limited takası yok, Robux gönderimi 100 ile sınırlı, otomatik yenilenmiyor (günlük ücretsiz eşya çelişkili, verilmedi)
+- Kodlar:
+  - Run a Christmas Tree Lot `SNOWWOLF` (30 dk 2x Reputation)
+  - RIVALS `COMMUNITY28` (rastgele Community Weapon Wrap; geliştirici takibi şart)
+  - Roblox Is Unbreakable `RIUISUNBREAKABLE` (Pure Arrow + Mastery DISC + 24 sa EXP Booster; miktarlar kaynağa göre değişiyor)
+- Liste: Adopt Me Christmas 5 Ara, Plus Days bitişi 7 Ara, Adopt Me 1. hafta bitişi 11 Ara, Sol's RNG Ado konseri 12 Ara
+- Yeni ikonlar: `tree`, `browser`
+- Takip adayları: Fisch Advent Calendar 2026 ödülleri (1. gün Mistletoe Bobber; tam liste çelişkili), Fischmas 2026 (12 Ara 17:00 UTC, tek kaynak), RIVALS Festive etkinliği 2026 (doğrulanamadı), Bloxburg Christmas + Elf Hunt 2026 (tarih çelişkili), Grow a Garden Christmas (tarihler 2025'e ait olabilir), Terrain Early Access SDF / Virtual Texturing / Projected Decals (tek üçüncü taraf kaynak), Paid Access Demo Mode (1 Ara, ayrıntı doğrulanmadı), Run a Christmas Tree Lot `JACKFROST` (ödül bulunamadı), Fisch `AdventSoon` (ödül bulunamadı)
+- Not: devforum, create.roblox.com, pocketgamer.biz, beebom bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) ile yapıldı

@@ -723,6 +723,42 @@ def temple(size):
 ICONS.update(music=music, ticket=ticket, temple=temple)
 
 
+def tree(size):
+    im, d = _canvas()
+    # stacked triangle pine tree with a star and baubles (Christmas events / tree lots)
+    rrect(d, [220, 400, 292, 480], 8, (150, 95, 60))
+    poly(d, [(256, 230), (440, 420), (72, 420)], (40, 160, 90))
+    poly(d, [(256, 150), (400, 310), (112, 310)], (55, 180, 100))
+    poly(d, [(256, 80), (350, 210), (162, 210)], (70, 200, 115))
+    cx, cy, R, r = 256, 70, 52, 22
+    pts = []
+    for k in range(10):
+        a = -math.pi / 2 + k * math.pi / 5
+        rad = R if k % 2 == 0 else r
+        pts.append((cx + rad * math.cos(a), cy + rad * math.sin(a)))
+    poly(d, pts, (255, 210, 70), w=10)
+    for bx, by, col in [(200, 280, (240, 70, 80)), (310, 360, (120, 200, 255)), (180, 385, (255, 196, 46)),
+                        (300, 250, (255, 110, 170))]:
+        ell(d, [bx - 22, by - 22, bx + 22, by + 22], col, w=8)
+    return _fin(im, size)
+
+
+def browser(size):
+    im, d = _canvas()
+    # browser window with tab bar, address bar and a play button (play in browser)
+    rrect(d, [40, 80, 472, 440], 30, (235, 240, 250))
+    rrect(d, [40, 80, 472, 170], 30, (120, 200, 255))
+    for x in (90, 135, 180):
+        ell(d, [x - 16, 109, x + 16, 141], (255, 255, 255), w=8)
+    rrect(d, [220, 105, 440, 145], 18, (255, 255, 255), w=8)
+    ell(d, [176, 210, 336, 370], (91, 227, 125))
+    poly(d, [(232, 250), (232, 330), (298, 290)], (255, 255, 255), w=10)
+    return _fin(im, size)
+
+
+ICONS.update(tree=tree, browser=browser)
+
+
 if __name__ == '__main__':
     rows = (len(ICONS) + 6) // 7
     sheet = Image.new('RGBA', (300 * 7, 300 * rows), (60, 40, 90, 255))
