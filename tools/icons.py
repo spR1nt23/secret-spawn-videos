@@ -759,6 +759,32 @@ def browser(size):
 ICONS.update(tree=tree, browser=browser)
 
 
+def wallet(size):
+    im, d = _canvas()
+    # leather wallet with a cash bill sticking out and a clasp (creator payouts / Roblox Wallet)
+    rrect(d, [120, 90, 400, 250], 14, (120, 220, 140), w=12)
+    ell(d, [225, 135, 295, 205], (90, 190, 110), w=10)
+    rrect(d, [50, 170, 462, 440], 34, (150, 95, 60))
+    rrect(d, [50, 170, 462, 240], 34, (180, 120, 80))
+    rrect(d, [330, 270, 470, 350], 26, (120, 75, 45))
+    ell(d, [370, 290, 410, 330], (255, 210, 70), w=8)
+    return _fin(im, size)
+
+
+def crosshair(size):
+    im, d = _canvas()
+    # scope crosshair (sniper / shooting games)
+    ell(d, [56, 56, 456, 456], (240, 70, 80))
+    ell(d, [116, 116, 396, 396], (255, 255, 255), w=12)
+    ell(d, [206, 206, 306, 306], (240, 70, 80), w=12)
+    for a, b in [((256, 20), (256, 150)), ((256, 362), (256, 492)), ((20, 256), (150, 256)), ((362, 256), (492, 256))]:
+        d.line(P([a, b]), fill=OUT, width=30 * S)
+    return _fin(im, size)
+
+
+ICONS.update(wallet=wallet, crosshair=crosshair)
+
+
 if __name__ == '__main__':
     rows = (len(ICONS) + 6) // 7
     sheet = Image.new('RGBA', (300 * 7, 300 * rows), (60, 40, 90, 255))

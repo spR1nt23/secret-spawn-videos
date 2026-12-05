@@ -329,3 +329,16 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikonlar: `tree`, `browser`
 - Takip adayları: Fisch Advent Calendar 2026 ödülleri (1. gün Mistletoe Bobber; tam liste çelişkili), Fischmas 2026 (12 Ara 17:00 UTC, tek kaynak), RIVALS Festive etkinliği 2026 (doğrulanamadı), Bloxburg Christmas + Elf Hunt 2026 (tarih çelişkili), Grow a Garden Christmas (tarihler 2025'e ait olabilir), Terrain Early Access SDF / Virtual Texturing / Projected Decals (tek üçüncü taraf kaynak), Paid Access Demo Mode (1 Ara, ayrıntı doğrulanmadı), Run a Christmas Tree Lot `JACKFROST` (ödül bulunamadı), Fisch `AdventSoon` (ödül bulunamadı)
 - Not: devforum, create.roblox.com, pocketgamer.biz, beebom bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) ile yapıldı
+
+## 2026-12-06
+- Roblox Wallet yayılımı başladı (takip; DevForum "Introducing Roblox Wallet and Card" 3 Ara güncellemesi + Creator Updates changelog + Weekly Recap 30 Kas–4 Ara): uygun ABD yaratıcılarına davet, iş günü bazında USD ödeme, bankaya transfer; ilk dalga davetli 18+ bağımsız (sole proprietor) yaratıcılar, opt-in; DevEx ABD'de 2027 ortasına kadar kalıyor ("ayda 30.000 Robux" iddiası sadece X, verilmedi)
+- Paid Access Demo Mode (1–2 Ara; create.roblox.com docs + Weekly Recap): ücretli giriş oyunlarında "Enable Demo Mode" ile herkes satın almadan girip deneyebiliyor, yaratıcı satın almayanların erişimini script ile sınırlıyor ("tek oturum" sınırı doğrulanmadı, verilmedi) (sadece uzun)
+- Fisch Advent Calendar 2026 (takip; 1–31 Ara, 31 günlük ödül, Moosewood'da Tom Elf): 1. gün Mistletoe Bobber, 2. gün 20 Candy Cane Cluster bait, 3. gün Christmas Tree Lantern, 4. gün Christmas Hat, 5. gün Nutcracker Caster rod (Robux atlama fiyatları çelişkili, verilmedi)
+- Kodlar:
+  - Rooster Rivals `13MILLIONVISITS` (13.000 Coins + 13M kupa + "13M Legend" unvanı + 1 sa 2x XP)
+  - Snipe For Animals `WINTERISCOMING` (5 dk 2x Money), `R4NG3` (5 dk 2x Training; sadece uzun)
+  - Hide & Block `1MVISITS` (200 Coins), `GAMEMODES` (150 Coins; sadece uzun) (Hide & Block grubu şart)
+- Liste: Plus Days bitişi 7 Ara, Adopt Me 1. hafta bitişi 11 Ara, Sol's RNG Ado konseri 12 Ara, Fisch Advent bitişi 31 Ara
+- Yeni ikonlar: `wallet`, `crosshair`
+- Takip adayları: Grow a Garden Christmas Event 2026 (5 Ara 21:30 UTC → 12 Ara, sadece fan wiki/sızıntı), Terrain Early Access SDF / Virtual Texturing / Projected Decals (Weekly Recap'te geçiyor, ayrıntı okunamadı), Next Generation Physics Solver + Fitting Maps (Studio Beta), Check Point: Roblox oyuncularını hedefleyen zararlı Chrome eklentileri (820 YouTube videosu; tek kaynak alıntısı), oyun içi private server satın alma (ayrıntı yok), RIVALS Festive etkinliği (12 Ara 02:00 UTC, tek kaynak), Jujutsu Ragdoll Sandbox `200KMEMBERS`/`400KMEMBERS` (çelişkili), Stand Out `COOLPATCHBRO` (tek kaynak), Spin and Hide `100KVISITS`, Cheat During The Test `1MVISITS`, Plus Days günlük eşya düşüşleri (10:00 PT, RTC)
+- Not: devforum, beebom, timesaver.gg, myleafs bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı
