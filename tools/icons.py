@@ -785,6 +785,38 @@ def crosshair(size):
 ICONS.update(wallet=wallet, crosshair=crosshair)
 
 
+def mountain(size):
+    im, d = _canvas()
+    # two snowy peaks over rolling hills (terrain tools)
+    poly(d, [(40, 430), (200, 140), (360, 430)], (120, 130, 160))
+    poly(d, [(200, 140), (250, 230), (220, 215), (195, 245), (165, 215), (150, 230)], (255, 255, 255), w=10)
+    poly(d, [(200, 430), (340, 200), (480, 430)], (95, 105, 140))
+    poly(d, [(340, 200), (382, 270), (355, 258), (335, 282), (312, 260), (300, 268)], (255, 255, 255), w=10)
+    d.pieslice(B([10, 360, 300, 520]), 180, 360, fill=(70, 190, 100), outline=OUT, width=W * S)
+    d.pieslice(B([220, 380, 510, 520]), 180, 360, fill=(90, 210, 115), outline=OUT, width=W * S)
+    d.rectangle(B([0, 450, 512, 512]), fill=(0, 0, 0, 0))
+    return _fin(im, size)
+
+
+def gear(size):
+    im, d = _canvas()
+    # cog wheel with a bouncing ball (physics / engine)
+    cx, cy = 256, 256
+    pts = []
+    for k in range(8):
+        base = k * math.pi / 4
+        for da, rad in ((-0.22, 150), (-0.13, 205), (0.13, 205), (0.22, 150)):
+            a = base + da
+            pts.append((cx + rad * math.cos(a), cy + rad * math.sin(a)))
+    poly(d, pts, (255, 196, 46))
+    ell(d, [cx - 95, cy - 95, cx + 95, cy + 95], (120, 200, 255))
+    ell(d, [cx - 40, cy - 40, cx + 40, cy + 40], (240, 70, 80), w=10)
+    return _fin(im, size)
+
+
+ICONS.update(mountain=mountain, gear=gear)
+
+
 if __name__ == '__main__':
     rows = (len(ICONS) + 6) // 7
     sheet = Image.new('RGBA', (300 * 7, 300 * rows), (60, 40, 90, 255))

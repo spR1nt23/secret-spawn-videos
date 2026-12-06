@@ -342,3 +342,16 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikonlar: `wallet`, `crosshair`
 - Takip adayları: Grow a Garden Christmas Event 2026 (5 Ara 21:30 UTC → 12 Ara, sadece fan wiki/sızıntı), Terrain Early Access SDF / Virtual Texturing / Projected Decals (Weekly Recap'te geçiyor, ayrıntı okunamadı), Next Generation Physics Solver + Fitting Maps (Studio Beta), Check Point: Roblox oyuncularını hedefleyen zararlı Chrome eklentileri (820 YouTube videosu; tek kaynak alıntısı), oyun içi private server satın alma (ayrıntı yok), RIVALS Festive etkinliği (12 Ara 02:00 UTC, tek kaynak), Jujutsu Ragdoll Sandbox `200KMEMBERS`/`400KMEMBERS` (çelişkili), Stand Out `COOLPATCHBRO` (tek kaynak), Spin and Hide `100KVISITS`, Cheat During The Test `1MVISITS`, Plus Days günlük eşya düşüşleri (10:00 PT, RTC)
 - Not: devforum, beebom, timesaver.gg, myleafs bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı
+
+## 2026-12-07
+- Terrain Early Access (DevForum Announcements "Create Expansive, Immersive Worlds: Signed Distance Fields, Virtual Texturing, and Projected Decals" + Weekly Recap 30 Kas–4 Ara + @RobloxCreators X): SDF ile pürüzsüz arazi (merdiven basamağı kenarları yok), Virtual Texturing ile uzakta keskin materyaller, Projected Decals arazinin her kıvrımını takip ediyor; programa başvuru + hesap ayarından opt-in + Terrain Editor'da "Upgrade to SDF Terrain"; yol haritasında 2027 ortasıydı, erken geldi (Stamp/Fill Water/Mask araçları tek üçüncü taraf kaynak, verilmedi)
+- Next Generation Physics Solver [Studio Beta] (DevForum Announcements): daha kararlı fizik; File > Beta Features + yeniden başlatma + Workspace özelliği; sadece Studio, yayınlamak canlı oyunu değiştirmiyor; canlı oyun opt-in beta sonrası (sadece uzun)
+- Christmas etkinlikleri (resmi Roblox etkinlik kartları): RIVALS Festive 11 Ara 21:00 ET (12 Ara 02:00 UTC) → ~8 Oca (içerik duyurulmadı, verilmedi); 99 Nights in the Forest ilk Christmas güncellemesi 12 Ara 13:00 ET (18:00 UTC), haftalık Christmas güncellemeleri; short3'te + Sol's RNG Ado konseri 12 Ara (takip)
+- Kodlar:
+  - Wanted `WANTED` (10.000 Cash), `DEVV` (10.000 Cash; sadece uzun) (resmi Discord'da Bloxlink ile hesap bağlama şart)
+  - Steal with Spider Arms `HUSS` (100K Strength + 1 Ice Crown Egg), `CANDY` (50K Strength + 300K Cash; bir wiki doğrulanmadı diyor; sadece uzun) (tutorial bitirilmeli)
+  - Break Apart: Mech Battles `BREAK APART` (1.000 Scrap)
+- Liste: Plus Days bitişi 7 Ara, RIVALS Festive 11 Ara, Adopt Me 1. hafta bitişi 11 Ara, 99 Nights Christmas 12 Ara
+- Yeni ikonlar: `mountain`, `gear`
+- Takip adayları: Wanted `FRAG`/`UZI`/`BOOM` (verilmedi), Hide & Block Christmas güncellemesi (6–14 Ara 17:00 UTC, tek tracker), Grow a Garden Christmas 2026 (çelişkili), Fischmas 2026 (doğrulanamadı), profil bio görünürlük ayarı 7 Ara (sadece arama özeti, doğrulanamadı), Stay the Night / Toilet Tower Defense Christmas güncellemeleri (tracker), Toilet Tower Defense `REBALANCE`, Lucky Kicks `RELEASE 3`
+- Not: devforum, create.roblox.com, endgametools bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı
