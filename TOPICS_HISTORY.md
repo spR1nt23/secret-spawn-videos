@@ -355,3 +355,16 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikonlar: `mountain`, `gear`
 - Takip adayları: Wanted `FRAG`/`UZI`/`BOOM` (verilmedi), Hide & Block Christmas güncellemesi (6–14 Ara 17:00 UTC, tek tracker), Grow a Garden Christmas 2026 (çelişkili), Fischmas 2026 (doğrulanamadı), profil bio görünürlük ayarı 7 Ara (sadece arama özeti, doğrulanamadı), Stay the Night / Toilet Tower Defense Christmas güncellemeleri (tracker), Toilet Tower Defense `REBALANCE`, Lucky Kicks `RELEASE 3`
 - Not: devforum, create.roblox.com, endgametools bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı
+
+## 2026-12-08
+- Oyun içi private server satışı (takip; DevForum Announcements "Offer Private Servers Right Inside Your Game" ~4–6 Ara + Weekly Recap 30 Kas–4 Ara + Creator Updates): MarketplaceService:PromptVIPServerPurchase(); Creator Dashboard'da private server açık olmalı; lobi butonu veya tur sonu istemi; fiyat private server ayarından (ücretsiz ya da aylık Robux); mevcut private server'lara hâlâ oyun dışından giriliyor
+- Advertising Integrations gelir payı 1 Oca → 1 Mart 2027'ye ertelendi (Creator Updates changelog + Weekly Recap): nitelikli ziyaret başına, oturum başına 1 ziyaret, Viewability Tracking API şart, marka sahibi deneyimler muaf; oran açıklanmadı (sadece uzun)
+- Christmas güncellemeleri: Dandy's World 2026 Christmas Event (resmi etkinlik sayfası + BlushCrunch X; 11 Ara → 15 Oca; saat verilmedi), Dress to Impress Winter Update (etkinlik listesi 12 Ara 11:00 ET → 31 Ara 11:00 ET; yeni Winter Set, DTI News X), Jailbreak 2026 Winter Update (geliştirici "Coming December", 3+ yıldır ilk yeni soygun; tarih 20/22 Ara çelişkili → "later in December")
+- Kodlar:
+  - Neighbors `CHRISTMAS26` (75 Credits), `WINTER26` (50 Credits; Dexerto 50 Candies diyor; sadece uzun)
+  - Throw An Egg Into Space `CHRISTMAS` (5 Super Lucky Tosses), `TOSSCREW` (+%10 Luck; sadece uzun) (tutorial bitirilmeli)
+  - Stand Out `COOLPATCHBRO` (10 Mysterious Arrows; Studio Umbra: Europa grubu şart)
+- Liste: Dandy's World Christmas 11 Ara, RIVALS Festive 11 Ara, DTI Winter 12 Ara, DTI Winter bitişi 31 Ara
+- Yeni ikon yok
+- Takip adayları: Create Swords `8KCCU`/`1MILLION`/`2MILLION` (bitiş tarihleri çelişkili, verilmedi), Hide & Block Christmas (6–14 Ara, tracker), Brookhaven / 100 Days At Sea / Hypershot Christmas (18 Ara, tek kaynak), Stay the Night Christmas (27 Ara'ya kadar), Throw An Egg Into Space `RELEASE`/`100LIKES`/`LUCKY`, Neighbors Christmas Ornaments
+- Not: devforum, endgametools bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı
