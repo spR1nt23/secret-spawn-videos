@@ -368,3 +368,19 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikon yok
 - Takip adayları: Create Swords `8KCCU`/`1MILLION`/`2MILLION` (bitiş tarihleri çelişkili, verilmedi), Hide & Block Christmas (6–14 Ara, tracker), Brookhaven / 100 Days At Sea / Hypershot Christmas (18 Ara, tek kaynak), Stay the Night Christmas (27 Ara'ya kadar), Throw An Egg Into Space `RELEASE`/`100LIKES`/`LUCKY`, Neighbors Christmas Ornaments
 - Not: devforum, endgametools bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı
+
+## 2026-12-09
+- Panel yönlendirmesi: 3 Short'un üçü de kod Short'u (kanca: FREE + ödül ilk cümlede; outro: "comment if a code doesn't work")
+- Spawn Effects (DevForum Announcements "Introducing Spawn Effects"): ücretsiz/ücretli Plus üyeleri katılma/yeniden doğma animasyonu takabiliyor; açılışta 3 Roblox efekti (Sunring, Violet Vortex, Rising Phoenix); Marketplace > Customize > Animations; ücretsiz Plus (Plus Days) 9 Ara'dan sonra yükseltmeli; oyunlar Studio'da kapatabiliyor; yaratıcı yapımı efekt satışı "ileride" (sadece uzun)
+- Fischmas 2026 (takip; Roblox etkinlik sayfası alıntısı + funsoft/endgametools/mobilegaminghub): 12 Ara 17:00 UTC = 12:00 ET → 9 Oca; Northstar Express ile yeni North Pole bölgesi, sınırlı balık ve oltalar (sadece uzun)
+- Sol's RNG x Ado 2. konser (takip): 12 Ara Cmt, 17:00–17:10 JST ≈ 03:00 ET (kaynaklar 17:00/17:10 çelişkili → "about 3 AM ET"); sonraki 26 Ara, 9 Oca (sadece uzun)
+- Kodlar:
+  - Overflow `WINTERTIME` (25 Style + 25 Passive Roll + 100 Snowflake), `FROSTFAIR` (20 Style + 20 Passive Roll) (`SORRY4DELAY` ~4–5 Ara'da bitti, verilmedi)
+  - Ishin `SANTA` (75 Reroll), `SNOWY` (12.500 Yen), `snowman` (30 Reroll; küçük harf) (Luure grubu şart)
+  - Roll a Plant `HOHOHO` (5 dk 11x Luck), `1KCCU` ($20K + 1.5x Luck)
+  - Eat 1 Million Cookies `HAPPYHOLIDAYS` (2 Christmas Roll; sadece short1)
+  - KILLSTREAK `150KFAVORITES` (3 Random Case; sınırlı kullanım; sadece short3)
+- Liste: RIVALS Festive 11 Ara, 99 Nights Christmas 12 Ara, Fischmas 12 Ara, DTI Winter 12 Ara
+- Yeni ikon yok
+- Takip adayları: Roblox 2D araçları ("Be Part of What's Next for 2D", 2027 başı; ayrıntı okunamadı), Observability araçları (session browser, client log; ayrıntı yok), Roll a Plant `FESTIVE`/`SNOWY` (tek kaynak), Toilet Tower Defense `ChristmasXP`/`200FreePresents` (tek kaynak), Origin `SOULFORM` (tek kaynak), +1 Shadow Army `WORLD12` (doğrulanamadı), Anime Vanguards `ItsCold`/`Winter26` (Şubat 2026'da bitmiş olabilir), Bee Swarm `FestiveFrogs` (süresi dolmuş), Grow a Garden Christmas 2026 (resmi tarih yok), Adopt Me Christmas 2. hafta (2026 tarihi yok), BofA Roblox hisse yükseltmesi (finans, verilmedi)
+- Not: devforum, roblox.com, beebom, pockettactics, ggrecon bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı
