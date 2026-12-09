@@ -384,3 +384,17 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikon yok
 - Takip adayları: Roblox 2D araçları ("Be Part of What's Next for 2D", 2027 başı; ayrıntı okunamadı), Observability araçları (session browser, client log; ayrıntı yok), Roll a Plant `FESTIVE`/`SNOWY` (tek kaynak), Toilet Tower Defense `ChristmasXP`/`200FreePresents` (tek kaynak), Origin `SOULFORM` (tek kaynak), +1 Shadow Army `WORLD12` (doğrulanamadı), Anime Vanguards `ItsCold`/`Winter26` (Şubat 2026'da bitmiş olabilir), Bee Swarm `FestiveFrogs` (süresi dolmuş), Grow a Garden Christmas 2026 (resmi tarih yok), Adopt Me Christmas 2. hafta (2026 tarihi yok), BofA Roblox hisse yükseltmesi (finans, verilmedi)
 - Not: devforum, roblox.com, beebom, pockettactics, ggrecon bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı
+
+## 2026-12-10
+- Panel yönlendirmesi: 3 Short'un üçü de kod Short'u (kanca: FREE + ödül ilk cümlede; outro: "comment if a code doesn't work")
+- Riot Games Roblox oyunları (Roblox Newsroom "New Riot Games Titles Launching This Week on Roblox" + Riot X + esports.gg/Inven Global): Twin Atlas ile, 9 Ara'da çıktı, ücretsiz, mobil/PC/konsol. League of Legends: Wreck the Nexus (ARAM tarzı, tek küçük koridor, otomatik ölçekleme, 12 şampiyon: Jinx, Vi, Ahri, Blitzcrank, Lux, Sona, Caitlyn, Garen, Malphite, Nami, Master Yi, Yasuo; kimse kırmazsa Nexus ortaya süzülüyor); Teamfight Tactics: Spatula Smackdown (sade auto battler, eşya yok, tek dükkan carousel, dev spatula). Riot: uzun vadeli karar yok (sadece uzun)
+- Roblox Build ABD yayılımı (takip; 8 Ara, TechCrunch + ai.info/TheBrief): yaşı doğrulanmış 9+ oyuncular, aşamalı; şimdilik 2D/2.5D, 3D sonra; küresel 2027; test ülkelerinde 1,3M oyuncu 300K+ oyun ("16+ inceleme" iddiası tek kaynak, verilmedi) (sadece uzun)
+- Kodlar:
+  - Last Stop `ITSBEGINNINGTOLOOKALOTLIKECHRISTMAS` (700 Tickets, yeni 6 Ara), `ILOVELASTSTOP` (700), `THEOCEANISBACK!` (600; sadece short3), `CUTIES!` (500; sadece short3) (level 5 şart)
+  - Hide & Block `MERRYCHRISTMAS`, `5MVISITS` (oyunun Roblox sayfasında; ödül "free Coins" — 250/200 tek kaynak, verilmedi; grup şart)
+  - Roll a Stickman `RANKED` (roll sayısı 400–1.700 çelişkili → "free rolls"; 5 Trait Reroll + 10 Card Tome + iksir + 2 sandık; sadece short1)
+  - Chasing `GoodbyeOldShadow` (3 Roll; büyük/küçük harf), `UPD7` (5 Roll)
+- Liste: RIVALS Festive 11 Ara, Dandy's World Christmas 11 Ara, 99 Nights Christmas 12 Ara, Fischmas 12 Ara
+- Yeni ikon yok; render.py code_box uzun kodları otomatik küçültüyor (maxw)
+- Takip adayları: Overflow `7777LIKES` (4 Ara'da bitti), Kizuna `SNOWUPDATE` (10 Ara bitiyor), `CONTENTCREATOR` (kısıt olabilir), The Forge `HOTFIXDUNGEONS`/`DUNGEONSHOTFIX` (durum çelişkili), Racket Rivals `CHRISTMAS`/`MERRYCHRISTMAS` (çelişkili), Roll a Stickman `30KLIKES` (doğrulanamadı), Sparkling `MBALL`/`mball2`, CloverFall `BUGFIX1`, Gakuran `1MOREWEEK`, Light Up Christmas `JINGLEBELLS` (çelişkili), Sailor Piece `CHRISTMAS` (tek kaynak), Riot oyunlarının oyuncu sayıları
+- Not: devforum, about.roblox.com, techcrunch, progameguides, destructoid, beebom, ggrecon, robloxden bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı

@@ -141,7 +141,13 @@ def bullet_row(txt, w, h, accent, fs):
     return row
 
 
-def code_box(code, fs, accent):
+def code_box(code, fs, accent, maxw=None):
+    if maxw:  # shrink long codes until the box fits
+        while fs > 24:
+            b = code_box(code, fs, accent)
+            if b.width <= maxw:
+                return b
+            fs -= 4
     lab = crop_alpha(text_img('CODE:', F(LILITA, int(fs * 0.5)), WHITE), 0)
     t = crop_alpha(text_img(code, F(BEBAS, fs), accent, stroke=max(3, fs // 16)), 0)
     padx = int(fs * 0.35); h = int(fs * 1.25)
@@ -275,7 +281,7 @@ def build_short_scene(sc, meta, W, H, items_acc):
         ty = 1235 + tb.height / 2 - 60
         els.append(El(tb, W / 2, ty, 0.3, anim='up'))
         if sc.get('code'):
-            els.append(El(code_box(sc['code'], 84, A), W / 2, ty + tb.height / 2 + 85, 0.45, anim='up'))
+            els.append(El(code_box(sc['code'], 84, A, maxw=1000), W / 2, ty + tb.height / 2 + 85, 0.45, anim='up'))
     elif sc['type'] == 'outro':
         q = fit_lines(sc['q'], 200, 9, 980, lh=0.9)
         els.append(El(q, W / 2, 720, 0.0))
@@ -303,7 +309,7 @@ def build_long_scene(sc, W, H, items_acc):
         parts.append(('l', label_box(sc['game'], F(LILITA, 36), WHITE, (12, 10, 24, 215), 22, 58, r=10), 0.1, 22))
         parts.append(('t', title_block(sc['title'], 98, RW, A, 6), 0.2, 26))
         if sc.get('code'):
-            parts.append(('k', code_box(sc['code'], 64, A), 0.32, 22))
+            parts.append(('k', code_box(sc['code'], 64, A, maxw=900), 0.32, 22))
         for i, b in enumerate(sc.get('bullets', [])):
             parts.append(('b', bullet_row(b, RW, 62, A, 32), 0.45 + i * 0.35, 14))
         total = sum(p[1].height + p[3] for p in parts) - parts[-1][3]
