@@ -398,3 +398,17 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikon yok; render.py code_box uzun kodları otomatik küçültüyor (maxw)
 - Takip adayları: Overflow `7777LIKES` (4 Ara'da bitti), Kizuna `SNOWUPDATE` (10 Ara bitiyor), `CONTENTCREATOR` (kısıt olabilir), The Forge `HOTFIXDUNGEONS`/`DUNGEONSHOTFIX` (durum çelişkili), Racket Rivals `CHRISTMAS`/`MERRYCHRISTMAS` (çelişkili), Roll a Stickman `30KLIKES` (doğrulanamadı), Sparkling `MBALL`/`mball2`, CloverFall `BUGFIX1`, Gakuran `1MOREWEEK`, Light Up Christmas `JINGLEBELLS` (çelişkili), Sailor Piece `CHRISTMAS` (tek kaynak), Riot oyunlarının oyuncu sayıları
 - Not: devforum, about.roblox.com, techcrunch, progameguides, destructoid, beebom, ggrecon, robloxden bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı
+
+## 2026-12-12
+- Panel yönlendirmesi: short1 + short3 kod Short'u (kanca: FREE + ödül ilk cümlede; outro: "comment if a code doesn't work"), short2 haber Short'u (Cloud Play)
+- Cloud Play (DevForum Announcements "Introducing Cloud Play: Smoother, More Stable Gameplay on Lower-End Devices", 11 Ara + Roblox Help "Play Roblox with Cloud Play"): istemcinin çoğu bulut sunucusunda çalışıp telefona akıyor; daha az çökme, daha yüksek FPS hedefi; küçük rastgele grup, ABD + Kanada'daki bazı Roblox Plus üyeleri, desteklenen Android cihazlar; açma/isteme yolu yok, Play → "Play with Cloud Play" seçeneği çıkarsa
+- Rezerve sunucularda arkadaşa katılma [Beta] (DevForum Announcements "Let Players Join Friends in Reserved Servers" + Creator Updates): 14 Ara'dan itibaren beta'ya katılan oyunlarda Friends listesi/profilden arkadaşın rezerve sunucusuna katılım (katılım ayarları izin verirse); Play butonu ve eşleştirme hâlâ public sunucu (sadece uzun)
+- Brookhaven RP Winter Festival (oyunun Roblox etkinlik listesi + endgametools/mobilegaminghub): 18 Ara 19:00 UTC = 2 PM ET → 1 Oca, günlük ödüller; kayak dağı / buz pisti / Advent takvimi sadece rehberler ("guides say") (sadece uzun)
+- Kodlar:
+  - The Forge `IMOUTOFCODEIDEAS` (15 Reroll; bazı listeler + 1.000 Twilight Shard; 14 Ara'da bitebilir), `34BBH65F` (10 Reroll + 5 Mastery Scroll) (Mailbox > Codes)
+  - Blue Lock Rivals `NELNAGIREWORK2` (5 Lucky Spin + 5 Lucky Flow), `JUMPINGTURN` (5 OG Lucky Spin), `BIGTHINGSOON` (5 Lucky Flow) (level 10 + grup şart; short3 + uzun)
+  - Run a Christmas Tree Lot `PSYCHOSPIDER` (15 dk 5x Cash + Reputation), `EGGNOG` (1 Tree Roll; sadece uzun), `REINDEER` (12 sa Instant Delivery; sadece uzun)
+- Liste: Fischmas + 99 Nights Christmas canlı (12 Ara), rezerve sunucu arkadaş katılımı 14 Ara, Brookhaven Winter Festival 18 Ara, RIVALS Festive bitişi 8 Oca
+- Yeni ikon: `cloud`
+- Takip adayları: Volleyball Legends Update 100 (12 Ara 11:30 AM ET; `UPDATE_99`/`SEASON_21`/`LET_IT_SNOW` muhtemelen değişecek, verilmedi), Anime Vanguards `EternalPuppet`/`Union`/`YouSayRun` (13 Ara'da bitiyor denildi, verilmedi), Fisch `NorthstarCrashed` (süresi dolmuş olabilir), Hide & Block Christmas Part 2 (13 Ara, tek kaynak), 99 Nights Christmas içeriği (açıklanmadı), RIVALS Festive içeriği/Advent takvimi (doğrulanmadı), Studio MCP Server güncellemesi (10 Ara), Weekly Recap 7–11 Ara (henüz görülmedi), Brookhaven Advent ödülleri
+- Not: devforum, create.roblox.com, en.help.roblox.com, timesaver, boundbyflame bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) + scratchpad assets ile yapıldı

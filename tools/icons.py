@@ -817,6 +817,26 @@ def gear(size):
 ICONS.update(mountain=mountain, gear=gear)
 
 
+def cloud(size):
+    im, d = _canvas()
+    # puffy cloud with a play button and stream arrows down to a phone (cloud gaming / Cloud Play)
+    rrect(d, [180, 330, 332, 492], 22, (60, 60, 80))
+    rrect(d, [196, 350, 316, 460], 10, (120, 200, 255), w=8)
+    ell(d, [60, 150, 220, 300], (235, 240, 250))
+    ell(d, [292, 150, 452, 300], (235, 240, 250))
+    ell(d, [150, 60, 362, 272], (235, 240, 250))
+    rrect(d, [100, 200, 412, 300], 50, (235, 240, 250))
+    d.rectangle(B([110, 200, 402, 286]), fill=(235, 240, 250))
+    ell(d, [206, 120, 306, 220], (240, 70, 80), w=10)
+    poly(d, [(242, 145), (242, 195), (282, 170)], (255, 255, 255), w=8)
+    for x in (226, 286):
+        poly(d, [(x - 24, 292), (x + 24, 292), (x, 326)], (255, 196, 46), w=8)
+    return _fin(im, size)
+
+
+ICONS.update(cloud=cloud)
+
+
 if __name__ == '__main__':
     rows = (len(ICONS) + 6) // 7
     sheet = Image.new('RGBA', (300 * 7, 300 * rows), (60, 40, 90, 255))
