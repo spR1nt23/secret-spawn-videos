@@ -412,3 +412,17 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikon: `cloud`
 - Takip adayları: Volleyball Legends Update 100 (12 Ara 11:30 AM ET; `UPDATE_99`/`SEASON_21`/`LET_IT_SNOW` muhtemelen değişecek, verilmedi), Anime Vanguards `EternalPuppet`/`Union`/`YouSayRun` (13 Ara'da bitiyor denildi, verilmedi), Fisch `NorthstarCrashed` (süresi dolmuş olabilir), Hide & Block Christmas Part 2 (13 Ara, tek kaynak), 99 Nights Christmas içeriği (açıklanmadı), RIVALS Festive içeriği/Advent takvimi (doğrulanmadı), Studio MCP Server güncellemesi (10 Ara), Weekly Recap 7–11 Ara (henüz görülmedi), Brookhaven Advent ödülleri
 - Not: devforum, create.roblox.com, en.help.roblox.com, timesaver, boundbyflame bu oturumda doğrudan açılamadı; arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) + scratchpad assets ile yapıldı
+
+## 2026-12-13
+- Panel yönlendirmesi: short1 + short3 kod Short'u (kanca: FREE + ödül ilk cümlede; outro: "comment if a code doesn't work"), short2 haber Short'u (Fischmas canlı)
+- Fischmas 2026 (takip; resmi Roblox etkinlik kartı "Fischmas - Fisch [ADVENT]" + funsoft/beebom/voxelupdates): 12 Ara 17:00 UTC = 12 PM ET canlı → 9 Oca 12 PM ET; Northstar Express ile yeni North Pole bölgesi, sınırlı Fischmas balıkları, sınırlı süreli oltalar, Christmas ödülleri (balık/olta adları ve fiyatlar doğrulanmadı, verilmedi); Advent takvimi tüm Aralık
+- Serbest çizim/yaratım (free-form creation) oyunları 16+ (Weekly Recap 7–11 Ara, duyuru 10 Ara + create.roblox.com content-ratings): oyuncuların serbest çizim/boya/yazı yayınlayabildiği oyunlar (AssetService:PromptCreatePlatformContentAsync dahil) 16+ ile sınırlı; 3D parçayla inşa ve kıyafet yapmak sayılmıyor; daha güçlü moderasyon araştırılıyor, güncelleme 2027 başı (sadece uzun)
+- 2D araçlar (@RobloxCreators X 8 Ara + Weekly Recap + "Be Part of What's Next for 2D"): AnimatedImage, 2D Particles, Orthographic Camera Studio Beta'da; sadece Studio, canlı oyunlarda değil (2D Particles tam sürüm iddiası tek kaynak, verilmedi) (sadece uzun)
+- Kodlar:
+  - Toilet Tower Defense `200FreePresents` (200 Presents; ilk 10.000 kullanım), `ChristmasXP` (XP Boost; progameguides "2x Luck" diyor → sadece "XP boost") (büyük/küçük harf önemli)
+  - Roll a Username `BUGFIX2` (1.000 Luck Ticket + 3 Bonus Daily Spin + para boost'u; GGRecon 11 Ara oyunda denedi)
+  - Voxel Gun `1MVISITS` (Coins + Gems + Spins; yeni 10 Ara), `CHRISTMAS` (50 Coins + 25 Gems) (ilk online maçtan sonra, sandık menüsünden) (short3 + uzun)
+- Liste: Fischmas + RIVALS Festive canlı, rezerve sunucu arkadaş katılımı 14 Ara, Brookhaven Winter Festival 18 Ara, Fischmas bitişi 9 Oca
+- Yeni ikon yok; render.py code_box küçük harf içeren kodları Lilita One ile yazıyor (Bebas Neue'de küçük harf yok)
+- Takip adayları: Volleyball Legends Update 100 kodları (12 Ara 11:30 AM ET; kod adları henüz yoktu), Hunty Zombie `Frostess!`/`FieryQueen!` (ödül tek kaynak), RIVALS `FREE209` (tek kaynak), Sailor Piece `DEMONLORDUPDATE`/`BIGBUGFIXX` (level 12.500), Do Not Stop `CHRISTMAS`/`SOLSTICE`, Build an AI `DESERT`/`SANDSTORM`/`40KCCU`, 99 Nights Christmas içeriği (açıklanmadı), Grow a Garden Christmas 2026 (resmi bilgi yok), Roblox Archives (.rbx) erken erişim, ProductId değişikliği
+- Not: devforum, destructoid, rocodes bu oturumda doğrudan açılamadı (WebFetch DNS engeli); arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) + scratchpad assets ile yapıldı

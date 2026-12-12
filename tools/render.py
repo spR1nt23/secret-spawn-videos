@@ -149,7 +149,9 @@ def code_box(code, fs, accent, maxw=None):
                 return b
             fs -= 4
     lab = crop_alpha(text_img('CODE:', F(LILITA, int(fs * 0.5)), WHITE), 0)
-    t = crop_alpha(text_img(code, F(BEBAS, fs), accent, stroke=max(3, fs // 16)), 0)
+    # Bebas Neue has no lowercase: mixed-case codes (e.g. 200FreePresents) use Lilita One so the case stays exact
+    font = F(BEBAS, fs) if code == code.upper() else F(LILITA, int(fs * 0.78))
+    t = crop_alpha(text_img(code, font, accent, stroke=max(3, fs // 16)), 0)
     padx = int(fs * 0.35); h = int(fs * 1.25)
     w = lab.width + t.width + padx * 3
     box = pill(w, h, (10, 8, 22, 190), r=int(fs * 0.25), outline=accent, ow=max(3, fs // 22))
