@@ -426,3 +426,17 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikon yok; render.py code_box küçük harf içeren kodları Lilita One ile yazıyor (Bebas Neue'de küçük harf yok)
 - Takip adayları: Volleyball Legends Update 100 kodları (12 Ara 11:30 AM ET; kod adları henüz yoktu), Hunty Zombie `Frostess!`/`FieryQueen!` (ödül tek kaynak), RIVALS `FREE209` (tek kaynak), Sailor Piece `DEMONLORDUPDATE`/`BIGBUGFIXX` (level 12.500), Do Not Stop `CHRISTMAS`/`SOLSTICE`, Build an AI `DESERT`/`SANDSTORM`/`40KCCU`, 99 Nights Christmas içeriği (açıklanmadı), Grow a Garden Christmas 2026 (resmi bilgi yok), Roblox Archives (.rbx) erken erişim, ProductId değişikliği
 - Not: devforum, destructoid, rocodes bu oturumda doğrudan açılamadı (WebFetch DNS engeli); arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) + scratchpad assets ile yapıldı
+
+## 2026-12-14
+- Panel yönlendirmesi: short1 + short3 kod Short'u (kanca: FREE + ödül ilk cümlede; outro: "comment if a code doesn't work"), short2 haber Short'u (Adopt Me Holiday Pix)
+- Adopt Me Christmas 2. hafta "Holiday Pix" (takip; playadopt.me resmi notlar + sportskeeda + voxelupdates + elyxir.gg): 11 Ara 11:00 ET canlı; ren geyiği kızağında evcil hayvan fotoğrafı çekip Gingerbread kazanma; Reindeer Dragon (Legendary, 150.000 Gingerbread), Snowshoe Hare (Rare, 30.000), Pom Pom Lemming (Uncommon, 14.000); 3. hafta 18 Ara (resmi Roblox etkinliği). Frost Phoenix Flyer fiyatı çelişkili → verilmedi
+- 99 Nights in the Forest Christmas 1. hafta (takip; resmi etkinlik 12 Ara 13:00 ET + progameguides Week 1 rehberi + sportskeeda Reindeer Wrangler + ofzenandcomputing): görevlerle (buz pateni, ışık labirenti, kar yığınları, kızak teslimatı) ren geyiği kurtarma → altın hediye; sınırlı Reindeer Wrangler sınıfı; Candy Cane dükkanı ("guides say" ile; sonraki bölümler 19/26 Ara tahmin, verilmedi) (sadece uzun)
+- High-Fidelity Motion [Studio Beta] (DevForum Announcements + Weekly Recap 7–11 Ara + Creator Updates): Character Controller Library beta'sında opt-in hareket sistemi, Motion Matching + Root Motion, 150+ yeni animasyon klibi; yayındaki oyunlar değişmiyor; sadece Studio (sadece uzun)
+- Kodlar:
+  - Volleyball Legends Update 100 (resmi Roblox etkinliği 12 Ara 11:30 ET): `UPDATE_100` (5 Lucky Style Spin), `TSH_IS_BACK` (5 Lucky Style Spin), `CLANS` (5 Lucky Ability Spin) (destructoid + games.gg + progameguides)
+  - Fisch `MerryFischmas3` (Fischmas ödülleri, ayrıntı yok; level 25; resmi wiki 2.14), `CARBON` (Carbon Bobber), `SCARLET` (Scarlet skin; 15 Ara 16:00 UTC = 11:00 ET bitiyor) (short3 + uzun)
+  - Hunty Zombie `Frostess!` (Lucky Spin + Trait; robloxden 30 silah + 20 perk spin + 20 trait; level 5; ünlem dahil) (sadece uzun)
+- Liste: rezerve sunucu arkadaş katılımı 14 Ara, Fisch SCARLET bitişi 15 Ara, Adopt Me 3. hafta 18 Ara, Brookhaven Winter Festival 18 Ara
+- Yeni ikon yok (Volleyball için `dice`)
+- Takip adayları: RIVALS `FREE209`/`FREE208` (çelişkili), Hunty Zombie `ManySpinsSorry!` (doğrulanmadı), Grow a Garden `FREESEED` (çelişkili) ve Christmas 2026 (sadece fan wiki), Volleyball Legends klanlar (tek kaynak), Fruit Battlegrounds `BIGMILLIHUNNID!` (eski olabilir), Blox Fruits Update 30 / `LIGHTNINGABUSE` (doğrulanmadı), 99 Nights Christmas 2. bölüm (~19 Ara)
+- Not: devforum, destructoid, games.gg, playadopt.me bu oturumda doğrudan açılamadı (WebFetch DNS engeli); arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) + scratchpad assets ile yapıldı
