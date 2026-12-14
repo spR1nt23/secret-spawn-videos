@@ -440,3 +440,17 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikon yok (Volleyball için `dice`)
 - Takip adayları: RIVALS `FREE209`/`FREE208` (çelişkili), Hunty Zombie `ManySpinsSorry!` (doğrulanmadı), Grow a Garden `FREESEED` (çelişkili) ve Christmas 2026 (sadece fan wiki), Volleyball Legends klanlar (tek kaynak), Fruit Battlegrounds `BIGMILLIHUNNID!` (eski olabilir), Blox Fruits Update 30 / `LIGHTNINGABUSE` (doğrulanmadı), 99 Nights Christmas 2. bölüm (~19 Ara)
 - Not: devforum, destructoid, games.gg, playadopt.me bu oturumda doğrudan açılamadı (WebFetch DNS engeli); arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) + scratchpad assets ile yapıldı
+
+## 2026-12-15
+- Panel yönlendirmesi: short1 + short3 kod Short'u (kanca: FREE + ödül ilk cümlede; outro: "comment if a code doesn't work"), short2 etkinlik takvimi Short'u (16–19 Ara); popüler oyunlar (RIVALS, Grow a Garden, Blox Fruits, Brookhaven, Adopt Me)
+- Grow a Garden Christmas Part 2 (growagarden.fandom wiki: 1.80.0, 12 Ara 2026; Amrillylias sayfası; Christmas_Event_2026): yeni Mythical ürün Amrillylias (Festive tohum 14.000 Jingle Bells), Advent takvimi 25 Ara'ya kadar, sonraki haftalık güncelleme 19 Ara 21:30 UTC = 4:30 PM ET ("the wiki lists" diye verildi; 2025 Part 2 içerikleri yok sayıldı)
+- RIVALSMAS / RIVALS Festive 2026 (takip; resmi Roblox etkinlik kartı + rivalswiki.wiki + stealthygaming + timesaver): Advent takvimi (günde 1 düello kazan → Advent Key), Festive Skin Case, iki gizemli "???" etkinlik kartı 16 Ara 17:00 UTC = 12 PM ET ve 17 Ara 18:00 UTC = 1 PM ET; bitiş "early January" (8/9 Oca çelişkili)
+- Studio Beta nesne etkileşimleri (DevForum "[Studio Beta] Grab, Throw, and Use Objects with the Character Controller Library" + Weekly Recap 7–11 Ara): Grab and Hold, Aim and Throw, Orient and Position, Trigger; etiket/olayla opt-in; sadece R15; sadece Studio (sadece uzun)
+- Kodlar:
+  - RIVALS `FREE209` (3 Key; sonraki beğeni hedefinde bitiyor), `roblox_rtc` (5 Key; küçük harf), `BONUS` (1 Key), `BOOST` (1 Key), `COMMUNITY29` (1 Community Wrap; short1'de sadece açıklamada) (beğeni + Nosniy Games grubu şart)
+  - Grow a Garden `FREESEED` (3 Uncommon Seed Pack), `RDCAward` (RDC Award kupa kozmetiği), `BEANORLEAVE10` (Green Bean Chamber kozmetiği) (short3 + uzun)
+  - Blox Fruits `SUB2GAMERROBOT_EXP1` (30 dk 2x EXP), `Sub2UncleKizaru` (stat refund) (sadece uzun; Fourth Sea tarihi yok)
+- Liste: RIVALS gizemli kart 16 + 17 Ara, Brookhaven Winter Festival + Adopt Me 3. hafta 18 Ara, Grow a Garden güncellemesi 19 Ara
+- Yeni ikon yok
+- Takip adayları: RIVALS gizemli kartların içeriği (16/17 Ara), Draft Status / UIBlur Studio betaları (ayrıntı yok), Blox Fruits `LIGHTNINGABUSE` (çelişkili), The Forge `DUNGEONSHOTFIX`/`HOTFIXDUNGEONS` (çelişkili), Grow a Garden `torigate` (çelişkili), Steal a Brainrot `BESTBRAINROTEVER` (tek kaynak), MM2 Christmas 2026 (duyurulmadı), Beesmas 2026 (tarih yok), 99 Nights Christmas 2. bölüm (~19 Ara)
+- Not: devforum, destructoid, endgametools, timesaver bu oturumda doğrudan açılamadı (WebFetch DNS engeli); arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) + scratchpad assets ile yapıldı
