@@ -454,3 +454,18 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikon yok
 - Takip adayları: RIVALS gizemli kartların içeriği (16/17 Ara), Draft Status / UIBlur Studio betaları (ayrıntı yok), Blox Fruits `LIGHTNINGABUSE` (çelişkili), The Forge `DUNGEONSHOTFIX`/`HOTFIXDUNGEONS` (çelişkili), Grow a Garden `torigate` (çelişkili), Steal a Brainrot `BESTBRAINROTEVER` (tek kaynak), MM2 Christmas 2026 (duyurulmadı), Beesmas 2026 (tarih yok), 99 Nights Christmas 2. bölüm (~19 Ara)
 - Not: devforum, destructoid, endgametools, timesaver bu oturumda doğrudan açılamadı (WebFetch DNS engeli); arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) + scratchpad assets ile yapıldı
+
+## 2026-12-19
+- Panel yönlendirmesi: short1 + short3 kod Short'u (kanca: FREE + ödül ilk cümlede; outro: "comment if a code doesn't work"), short2 haber Short'u (Roblox Reality); uzun video "Everything Happening on Roblox This Week (Dec 13-19)" kalıbında
+- Roblox Reality ilk oyuncu önizlemesi (Roblox Newsroom "Inside Roblox Reality's First Player Preview" + beebom 17 Ara + RTC/RoUtility X): AI video dünya modeli oyun karelerini gerçek zamanlı fotogerçekçi yapıyor, oynanış değişmiyor; seçili Roblox Plus üyeleri, ABD, 13+; birkaç popüler oyunda (adlar yok); önümüzdeki aylarda daha çok oyuncu; geniş çıkış tarihi yok (15 dk oturum iddiası verilmedi)
+- Üçüncü taraf uygulama hatırlatması (DevForum "A Reminder About Third-Party Apps, Launchers, and Extensions" + Weekly Recap 7–11 Ara): bootstrapper/launcher/eklentiler Kullanım Şartları'na tabi; uygulama dosyası/belleğini değiştirmek (özel UI teması, imleç, font) yasak; uygulama adı verilmedi, yeni ban duyurulmadı (sadece uzun; tarafsız)
+- Adopt Me Christmas 3. hafta (18 Ara; bloxb + elyxir önizleme + fandom wiki): 6 yeni pet, Snow Globe Box (4 pet, adlar TBA), Gingerbread ile Gingerbread Friend, Furniture Frenzy dönüşü ("previews list"; Lebkuchen Chinchilla Robux fiyatı verilmedi) (sadece uzun)
+- Fischmas 3 (takip; fischipedia 2.14): Krampus-Kutter oltası 10.000 Peppermint (sadece uzun)
+- Kodlar:
+  - RIVALS `FREE210` (3 Key; 16–17 Ara; geliştirici takibi şart; sonraki beğeni hedefinde değişir) (short1 + uzun)
+  - Fisch `SaintNick` (250 Peppermint + 4 festive yemden 30'ar + Bag of Gifts Bobber + Saint Nick unvanı; FFBooyah "Snowglobe Bobber" diyor → çoğunluk kullanıldı) (short1 + uzun)
+  - Blue Lock Rivals (Yukimiya güncellemesi 13 Ara): `YUKIMIYAREVAMP` (5 Lucky Style + 5 Lucky Flow), `CHRISTMASCOMING` (5 Lucky Spin; tür çelişkili), `NEWTRAILERSOON` (5 Lucky Flow) (level 10 + grup; short3 + uzun; short1'de sadece YUKIMIYAREVAMP)
+- Liste: 99 Nights Christmas 2. hafta 19 Ara (rehberler), Brookhaven Winter Festival → 1 Oca, Fischmas → 9 Oca, RIVALSMAS → Ocak başı
+- Yeni ikon yok
+- Takip adayları: RIVALS gizemli kartların içeriği (16/17 Ara; hâlâ kaynak yok), Grow a Garden sonraki güncelleme (19 Ara wiki / 20 Ara 1 PM EST Christmas Part 3 iddiası; çelişkili), Blox Fruits Christmas/Update 31 (tarih yok), Roblox Archives (.rbx) + Luau asset creation API'leri (16–17 Ara DevForum, ayrıntı okunamadı), Weekly Recap 14–18 Ara (henüz yok), Oklahoma davası (hukuki, verilmedi), Kontra `VISITS8M`, Ro DXD `FROSTWHEEL`/`SKILLRESET`, Deceive `BETA`, Steal a Brainrot North Pole güncellemesi (13 Ara, kod yok)
+- Not: about.roblox.com, devforum, beebom, progameguides, pcgamer, elyxir, adoptme.fandom bu oturumda doğrudan açılamadı (WebFetch DNS engeli); arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) + scratchpad assets ile yapıldı
