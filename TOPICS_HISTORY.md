@@ -469,3 +469,17 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikon yok
 - Takip adayları: RIVALS gizemli kartların içeriği (16/17 Ara; hâlâ kaynak yok), Grow a Garden sonraki güncelleme (19 Ara wiki / 20 Ara 1 PM EST Christmas Part 3 iddiası; çelişkili), Blox Fruits Christmas/Update 31 (tarih yok), Roblox Archives (.rbx) + Luau asset creation API'leri (16–17 Ara DevForum, ayrıntı okunamadı), Weekly Recap 14–18 Ara (henüz yok), Oklahoma davası (hukuki, verilmedi), Kontra `VISITS8M`, Ro DXD `FROSTWHEEL`/`SKILLRESET`, Deceive `BETA`, Steal a Brainrot North Pole güncellemesi (13 Ara, kod yok)
 - Not: about.roblox.com, devforum, beebom, progameguides, pcgamer, elyxir, adoptme.fandom bu oturumda doğrudan açılamadı (WebFetch DNS engeli); arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) + scratchpad assets ile yapıldı
+
+## 2026-12-20
+- Panel yönlendirmesi: short1 + short3 kod Short'u (kanca: FREE + ödül ilk cümlede, son cümle başa bağlanıyor; outro: "comment if a code doesn't work"), short2 haber Short'u (Blox Fruits Christmas); uzun video "Roblox News Today: <büyük oyun güncellemesi> & N Codes" kalıbında
+- Blox Fruits Bulletin #028 (16 Ara; beebom + bloxb + ofzenandcomputing + timesaver + rosenberryrooms): 25 Ara'da Christmas Island'daki büyük ağaçta saatte bir bedava meyve (havuz/oran yok); üç denizde Noel Baba hediye teslimatı → Candy; Zioles'in yeni tatil gacha'sı + dönen aksesuar/kızaklar; Venom tam rework; Ice/Dark/Light/Flame yeni görseller (sadece uzun); güncellemenin kesin tarihi/saati yok
+- Jailbreak 2026 Winter Update (Roblox etkinlik kartı Sal 22 Ara 9 AM PT = 12 PM ET + Badimo X + allthings.how): "A New Robbery!" (adı/ayrıntısı yok; "3 yıldır ilk soygun" iddiası wiki ile çelişkili → söylenmedi), buz + kar fırtınası, avatar arka planları (sadece uzun)
+- Dress to Impress Winter Update (takip; @_Dress2Impress X + progameguides + DTI wiki): Snowflakes para birimi/dükkanı, Cookie Carving + Snowman Shuffling, Ice Skating dönüşü, Lana Elf Advent takvimi; bitiş 31 Ara (uzun)
+- Kodlar:
+  - Dress to Impress `SNOWBALL` (Puppy pet; Winter Update boyunca geçerli; resmi X) (short1 + uzun)
+  - Anime Crusaders X Christmas Part 1 (18 Ara; sportskeeda patch notes + progameguides + bloxinformer): `CHRISTMAS2026` (short1 + uzun), `CHRISTMASPARTY`, `CYBERPUNK`, `iCEQUEEN` (level 5) (short3 + uzun); her biri 20 Stat Cube + 100 Trait Remnant + 3.000 Snowflake + 2.500 Gem
+  - 99 Nights in the Forest `awardwinner_yay` (15 Diamonds + 3 Flame; eski ama kanalda ilk kez; rocodes 18 Ara aktif) (short1 + uzun)
+- Liste: Jailbreak Winter Update 22 Ara, Blox Fruits bedava meyveler 25 Ara, DTI Winter bitişi 31 Ara, Brookhaven Winter Festival → 1 Oca
+- Yeni ikon yok
+- Takip adayları: Blox Fruits Christmas güncellemesinin tarihi + Venom rework ayrıntıları, Jailbreak yeni soygunun adı (22 Ara), Grow a Garden Christmas Part 3 2026 (sadece 2025 makaleleri; doğrulanamadı), 99 Nights Christmas 2. hafta ayrıntıları (2025/2026 karışık), Steal an Egg `KRAMPUS`/`CHRISTMASWORLD` (tek kaynak, diğerleri "kod yok" diyor), Hide & Block `CHRISTMAS`/`RANKED` (tek kaynak), ACX `MAJORBUGFIXESCHRISTMAS` (tek kaynak), DTI `KITTYUUHH` (doğrulanmadı)
+- Not: pcgamesn, pockettactics, mobilegaminghub, growagarden.fandom bu oturumda doğrudan açılamadı (WebFetch DNS engeli); arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) + scratchpad assets ile yapıldı
