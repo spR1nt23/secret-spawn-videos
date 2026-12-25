@@ -269,9 +269,9 @@ def build_short_scene(sc, meta, W, H, items_acc):
     els = []; A = ACC[sc['acc']]
     if sc['type'] == 'intro':
         lines = fit_lines(meta['title_lines'], 200, 9, 980, lh=0.9)
-        els.append(El(lines, W / 2, 760, 0.0))
+        els.append(El(lines, W / 2, 760, -1.0))  # fully visible on frame 0 (hook)
         tag = label_box(meta['tag'], F(LILITA, 66), WHITE, RED, 34, 104, r=22, outline=DARK, ow=5)
-        els.append(El(tag, W / 2, 760 + lines.height / 2 + 90, 0.25))
+        els.append(El(tag, W / 2, 760 + lines.height / 2 + 90, -1.0))
     elif sc['type'] == 'item':
         els.append(El(circle_num('#%d' % sc['n'], 95, A, 120), W / 2, 380, 0.0))
         els.append(El(label_box(sc['game'], F(LILITA, 50), WHITE, (12, 10, 24, 215), 30, 78, r=12), W / 2, 545, 0.1))
@@ -296,9 +296,9 @@ def build_long_scene(sc, W, H, items_acc):
     els = []; A = ACC[sc['acc']]
     if sc['type'] == 'intro':
         lines = fit_lines(sc['lines'], 160, 8, 1700, lh=0.9)
-        els.append(El(lines, W / 2, 400, 0.0))
+        els.append(El(lines, W / 2, 400, -1.0))
         tag = label_box(sc['tag'], F(LILITA, 54), WHITE, RED, 30, 86, r=18, outline=DARK, ow=4)
-        els.append(El(tag, W / 2, 400 + lines.height / 2 + 75, 0.25))
+        els.append(El(tag, W / 2, 400 + lines.height / 2 + 75, -1.0))
     elif sc['type'] == 'item':
         ic = ICONS[sc['icon']](400)
         els.append(El(ic, 470, 470, 0.15, bob=8))

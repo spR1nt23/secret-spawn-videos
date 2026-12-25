@@ -495,3 +495,17 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikon yok
 - Takip adayları: Steal An Egg Trade Hub'ın gerçekten açılıp açılmadığı + takas kuralları, Jailbreak yeni soygunun adı (22 Ara), Blox Fruits Christmas güncelleme tarihi, Customuse araçlarının Studio'ya gelişi, RIVALS `FREE211` (bulunamadı), Hide & Block `CHRISTMAS`/`RANKED` (tek kaynak), ACX `DELAYDERSCHRISTMAS` (yazım çelişkili), Run a Christmas Tree Lot `REINDEER`/`EGGNOG` (tek kaynak), RENPO `OOPS`/`12KLIKES` (tek kaynak), Practical Basketball `CHRISTMAS2026` (doğrulanmadı), Grow a Garden Christmas Part 3 2026 (sadece 2025 makaleleri), Adopt Me 4. hafta (duyurulmadı)
 - Not: about.roblox.com, beebom bu oturumda doğrudan açılamadı (WebFetch DNS engeli); arama alıntıları kullanıldı. Render ayrı PYTHONPATH (pip --target) + scratchpad assets ile yapıldı
+
+## 2026-12-26
+- Panel yönlendirmesi: short1 bedava ödül Short'u (Blox Fruits saatlik meyve), short2 kod Short'u (ilk karede "15,000 FREE CASH"; outro: "comment if a code doesn't work"), short3 bedava ödül Short'u (Giftsplosion); uzun video "Roblox News Today: <A>, <B> & N New Codes" kalıbında. 22–25 Aralık setleri üretilmedi
+- Blox Fruits Christmas (takip; nerdschalk + puffermeme (Roblox etkinlik sayfası saatleri) + bloxodes + beebom): saatte bir rastgele bedava meyve, Christmas adasındaki büyük ağaç, üç denizde de; 25 Ara 12 AM ET → 26 Ara 10 PM ET (bazı rehberler sadece 25 Ara diyor); Venom rework 24 Ara'da canlı, Crawler formu, Permanent Venom 3.500 Robux; bedava meyve kodu yok
+- Jailbreak 2026 Winter Update (takip; resmi Roblox etkinlik kartı + jailbreak wiki + outputlag + jailbreakchangelogs): Dealership soygunu (camı kes ya da arabayla kır), sınırlı Stardust aracı 5M → 27 Ara'da 1,25M cash; soygun ödülü çelişkili → verilmedi (sadece uzun)
+- Giftsplosion 2026 (resmi Roblox etkinlik kartı "Unwrapping Day 2" + games.gg + joytify + beebom + bloxodes): 26 Ara 8 PM ET, en çok 5 hediye açılır, günde 1 hediye paketleme, 29 partner oyun, final 31 Ara
+- Kodlar:
+  - Jailbreak `winter26` (15.000 Cash; ATM; küçük harf) (short2 + uzun)
+  - RIVALS `FREE211` (3 Key; geliştirici takibi şart; sonraki beğeni hedefinde değişir) (short2 + uzun)
+  - The Forge `FORGEMASS` (15 Reroll) (short2 + uzun), `FORGEXMAS` (15 Reroll + 1.000 Snow Star; GamesRadar'a göre 26 Ara'da bitiyor), `KOSHINSAYSHI` (10 Reroll + 10 Weapon Mold + 10 Armor Mold) (sadece uzun)
+- Liste: Giftsplosion 2. gün 26 Ara, Blox Fruits meyve bitişi 26 Ara, Stardust en düşük fiyat 27 Ara, Giftsplosion finali 31 Ara
+- Yeni ikon yok; render.py: intro başlığı artık ilk karede tam görünür (kanca)
+- Takip adayları: Texas 75M $ anlaşması / FTC davası (hukuki, verilmedi), RIVALS `FREE212` (çıkmadı), Hide & Block `RANKED`/`CHRISTMAS`/`MERRYCHRISTMAS` (çelişkili), Supes `ROKA`/`CHRISTMAS`/`7000LIKES` (tek kaynak), MM2 Christmas 2026 (18 Ara → 18 Oca), 99 Nights Christmas 2. hafta (22 Ara), Blue Lock Rivals `CHRISTMASHYPE` (iki kaynak), Volleyball Legends Update 102 (bulunamadı)
+- Not: WebFetch bu oturumda kod/haber sitelerini açamadı (DNS engeli); arama alıntıları kullanıldı
