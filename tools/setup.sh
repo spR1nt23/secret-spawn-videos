@@ -34,7 +34,7 @@ done
 echo "== 4/4 fonts (Bebas Neue + Lilita One from npm @fontsource, woff -> ttf)"
 if [ ! -s "$ASSETS/BebasNeue.ttf" ] || [ ! -s "$ASSETS/LilitaOne.ttf" ]; then
   TMP="$(mktemp -d)"
-  ( cd "$TMP" && npm pack @fontsource/bebas-neue @fontsource/lilita-one --silent >/dev/null \
+  ( cd "$TMP" && npm pack @fontsource/bebas-neue@5 @fontsource/lilita-one@5 --silent >/dev/null \
       && mkdir bebas lilita \
       && tar xzf fontsource-bebas-neue-*.tgz -C bebas \
       && tar xzf fontsource-lilita-one-*.tgz -C lilita )
