@@ -837,6 +837,47 @@ def cloud(size):
 ICONS.update(cloud=cloud)
 
 
+def firework(size):
+    im, d = _canvas()
+    # rocket trail + colourful burst (New Year events)
+    cols = [(255, 214, 70), (255, 105, 160), (120, 200, 255), (110, 225, 130)]
+    cx, cy = 256, 200
+    d.line(P([(256, 490), (256, 250)]), fill=OUT, width=30 * S)
+    d.line(P([(256, 484), (256, 250)]), fill=(255, 150, 60), width=12 * S)
+    for k in range(12):
+        a = math.pi / 6 * k
+        x0, y0 = cx + 62 * math.cos(a), cy + 62 * math.sin(a)
+        x1, y1 = cx + 142 * math.cos(a), cy + 142 * math.sin(a)
+        d.line(P([(x0, y0), (x1, y1)]), fill=OUT, width=34 * S)
+        d.line(P([(x0, y0), (x1, y1)]), fill=cols[k % 4], width=16 * S)
+        ell(d, [x1 - 24, y1 - 24, x1 + 24, y1 + 24], cols[k % 4], w=9)
+    ell(d, [cx - 44, cy - 44, cx + 44, cy + 44], (255, 255, 255), w=12)
+    return _fin(im, size)
+
+
+def snowman(size):
+    im, d = _canvas()
+    # three-ball snowman with top hat and scarf
+    d.line(P([(150, 270), (60, 200)]), fill=OUT, width=16 * S)
+    d.line(P([(362, 270), (452, 200)]), fill=OUT, width=16 * S)
+    ell(d, [126, 290, 386, 500], (240, 247, 255))
+    ell(d, [160, 190, 352, 360], (240, 247, 255))
+    ell(d, [186, 84, 326, 224], (240, 247, 255))
+    rrect(d, [180, 200, 332, 236], 14, (240, 70, 80), w=10)
+    rrect(d, [288, 220, 322, 300], 8, (240, 70, 80), w=10)
+    rrect(d, [206, 12, 306, 100], 8, (70, 75, 110), w=12)
+    rrect(d, [166, 84, 346, 110], 8, (70, 75, 110), w=10)
+    for x in (232, 280):
+        d.ellipse(B([x - 9, 132, x + 9, 150]), fill=OUT)
+    poly(d, [(252, 156), (320, 172), (252, 182)], (255, 150, 60), w=8)
+    for y in (272, 320, 380, 430):
+        d.ellipse(B([245, y - 11, 267, y + 11]), fill=OUT)
+    return _fin(im, size)
+
+
+ICONS.update(firework=firework, snowman=snowman)
+
+
 if __name__ == '__main__':
     rows = (len(ICONS) + 6) // 7
     sheet = Image.new('RGBA', (300 * 7, 300 * rows), (60, 40, 90, 255))

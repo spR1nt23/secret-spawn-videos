@@ -509,3 +509,17 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikon yok; render.py: intro başlığı artık ilk karede tam görünür (kanca)
 - Takip adayları: Texas 75M $ anlaşması / FTC davası (hukuki, verilmedi), RIVALS `FREE212` (çıkmadı), Hide & Block `RANKED`/`CHRISTMAS`/`MERRYCHRISTMAS` (çelişkili), Supes `ROKA`/`CHRISTMAS`/`7000LIKES` (tek kaynak), MM2 Christmas 2026 (18 Ara → 18 Oca), 99 Nights Christmas 2. hafta (22 Ara), Blue Lock Rivals `CHRISTMASHYPE` (iki kaynak), Volleyball Legends Update 102 (bulunamadı)
 - Not: WebFetch bu oturumda kod/haber sitelerini açamadı (DNS engeli); arama alıntıları kullanıldı
+
+## 2026-12-27
+- Panel yönlendirmesi: short1 kod Short'u (kanca: FREE + ödül ilk cümlede; outro: "comment if a code doesn't work"), short2 haber Short'u (video reklamlar), short3 bedava ödül Short'u (Brookhaven); uzun video "Roblox News Today: <A>, <B> & N New Codes" kalıbında
+- Brookhaven yılbaşı (takip; brookhavenrp.com Winter Festival Week 2 + resmi Roblox etkinlik kartları + nerdschalk güncelleme günlüğü + resmi Discord "New Year's Eve haftasında güncelleme"): ilk kardan adam → Snowman prop, her gün bedava gizemli hediye → 1 Oca; "Happy New Year" 30 Ara 2 PM ET → 7 Oca (tek takipçi site → "an update tracker lists"): saatlik top düşüşü + havai fişek, bedava New Year House Party
+- Oyun öncesi video reklamlar (DevForum "Pre-Roll Ads: A New Way to Earn on Roblox" 14 Ara + Weekly Recap 14–18 Ara + ppc.land + mmm-online): 15 Ara'dan beri az sayıda mobil oyuncu, ücretsiz oyunlar, 5 sn sonra geçilebilir; Paid Access oyunlar ve Roblox Plus hariç; yaratıcıya %70, kapatılamıyor; 15 Şub 2027'den itibaren daha çok oyun
+- Adopt Me Christmas Celebrations (takip; 24 Ara, "son hafta"; playadopt.me + sportskeeda + allthings.how): Angelic Mistletroll 75.000 Gingerbread, Holly Moth 36.000, Aurelicorn 1.000 Robux; bitiş çelişkili (2/4 Oca) → verilmedi (sadece uzun)
+- Kodlar:
+  - Blue Lock Rivals `NEWTRAILER` (5 Lucky Spin + 5 Lucky Flow) (short1 + uzun), `WEXPERIMENT` (5 Lucky Spin), `CHRISTMASHYPE` (5 Lucky Flow) (sadece uzun; level 10 + grup)
+  - Find the Anomaly `CHRISTMAS` (750 Coins + 300 Candy) (short1 + uzun), `HOHOHO` (200 Candy + 2 Scanner) (sadece uzun)
+  - Anime Crusaders X `CHRISTMASSPIRITRUKIA` (35 Trait Remnant + 6.700 Snowflake) (short1 + uzun), `MERRYCHRISTMASEVEAC` (miktar çelişkili: 67+15K / 35+6,5K → miktar verilmedi) (sadece uzun)
+- Liste: Brookhaven yılbaşı 30 Ara, DTI Winter bitişi 31 Ara 11 AM ET, Giftsplosion finali 31 Ara 12 PM ET, Blox Fruits Christmas bitişi 4 Oca 12 AM ET
+- Yeni ikonlar: `firework`, `snowman`
+- Takip adayları: Volleyball Legends Update 102 kodları (26 Ara 11:30 AM ET), Grow a Garden Christmas Part 4 (26 Ara 4:30 PM ET → 2 Oca; içerik yok), RIVALS `FREE212` (çıkmadı), Fisch `MerryChristmas` (27 Ara 12 PM ET bitiyor, verilmedi) ve `ImFreezing` (çelişkili), Find the Anomaly `LINE0`/`SORRY4BUGS`, Anime Ultimate `XMASPART1!`/`QOL5!`/`DEFENSEMODE!`, Hide & Block `RANKED`/`CHRISTMAS` (çelişkili), Steal An Egg takas (ertelendi, yeni tarih yok), Headless Studio erken erişim, Brookhaven yılbaşı güncellemesinin gerçekten çıkışı
+- Not: WebFetch bu oturumda haber/kod sitelerini açamadı (DNS engeli); arama alıntıları kullanıldı
