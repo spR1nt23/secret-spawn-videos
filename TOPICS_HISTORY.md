@@ -523,3 +523,18 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikonlar: `firework`, `snowman`
 - Takip adayları: Volleyball Legends Update 102 kodları (26 Ara 11:30 AM ET), Grow a Garden Christmas Part 4 (26 Ara 4:30 PM ET → 2 Oca; içerik yok), RIVALS `FREE212` (çıkmadı), Fisch `MerryChristmas` (27 Ara 12 PM ET bitiyor, verilmedi) ve `ImFreezing` (çelişkili), Find the Anomaly `LINE0`/`SORRY4BUGS`, Anime Ultimate `XMASPART1!`/`QOL5!`/`DEFENSEMODE!`, Hide & Block `RANKED`/`CHRISTMAS` (çelişkili), Steal An Egg takas (ertelendi, yeni tarih yok), Headless Studio erken erişim, Brookhaven yılbaşı güncellemesinin gerçekten çıkışı
 - Not: WebFetch bu oturumda haber/kod sitelerini açamadı (DNS engeli); arama alıntıları kullanıldı
+
+## 2026-12-28
+- Panel yönlendirmesi: short1 kod Short'u ("600 FREE LUCKY SPINS"), short2 haber Short'u (Steal An Egg yeni biyom), short3 kod Short'u ("1 kod, 3 oyun": MERRYCHRISTMAS); uzun video "Roblox News Today: <A>, <B> & N New Codes" kalıbında
+- Steal An Egg (takip; resmi Roblox etkinlik kartı "New Biome is Coming!" + stealanegg.net + timesaver + allthings.how + eggnexo): yeni biyom 1 Oca 10 AM ET (oyun içi sayaç 2 Oca gösterdi → "event page says"), parlayan kristalli mağara, yeni yumurta/pet; Krampus Final Showdown 29 Ara 12 PM ET bitiyor; takas 18 Ara'da ertelendi, yeni tarih yok; genel kod yok
+- Grow a Garden Christmas Part 4 (takip; nerdschalk + outputlag + ggwtb + fandom wiki): son bölüm, 26 Ara 4:30 PM ET → 2 Oca 4 PM ET; Build a Snowman (3 kartopu + 2 Snowman Coal + 1 Festive Carrot → Mr. Flurry → 1 ödül), Frostipede %0,5; kömür oranı ve kürek vuruşu çelişkili → verilmedi (sadece uzun)
+- Studio (DevForum "Studio Updates: Better Studio Performance and New MCP Capabilities", 17 Ara): açılışta %18'e kadar daha az bellek; MCP ajanları playtest sırasında değişiklik kaydedebiliyor, izin gerekli (sadece uzun)
+- Kodlar:
+  - Hunty Zombie `HappyChristmasHuntyZombies!` (200 silah + 200 perk spin + Trait; Trait 100/200 çelişkili → "at least 100"), `DormeoGotFired` (100 + 100 spin + 50 Trait) (level 5, lobi, harf duyarlı) (short1 + uzun)
+  - Stand Out `ITSCHRISTMAS` (5 Bizarre Arrow + 5.000 Dalas) (short1 + uzun), `STEELBLOCKRUN` (1 Corpse Part + 50 SBR Bucks) (sadece uzun) (Studio Umbra: Europa grubu şart)
+  - Shinobi Origins `MERRYCHRISTMAS` (100 Spin + 15 dk 2x Luck) (short3 + uzun), `SNOWY` (2 reset + 25K Candy Canes) (sadece uzun)
+  - RENPO `MERRYCHRISTMAS` (100 BUX + 3 Saved Resurrection Stone + 2 aksesuar), Four Blues `MERRYCHRISTMAS` (2 Race + 2 Clan Reroll + Mystery Crate + 1.225 Beli; 30 Ara 7 PM ET bitiyor denildi) (sadece short3)
+- Liste: Krampus bitişi 29 Ara, Brookhaven yılbaşı 30 Ara, Steal An Egg biyom 1 Oca, Grow a Garden Christmas bitişi 2 Oca
+- Yeni ikon yok
+- Takip adayları: Volleyball Legends Update 102 `ENCHO_IS_BACK`/`BYE_2026`/`SERVERS_ARE_SUFFERING` (Destructoid + Roonby; diğer listeler doğrulamıyor, verilmedi), RUNAWAYS `XMAS` (tek kaynak), Pixel Blade / Pixel Shinobi / Pixel Smash / TELEKINETIC `MERRYCHRISTMAS` (tek kaynak), Four Blues `YORUXCRYM`, Shinobi Origins `SNOWNOW`/`ICEKINGANDSANTA`, RIVALS `FREE212` (çıkmadı), RIVALSMAS bitişi 8 Oca 9 PM ET, Grow a Garden Christmas Tree hasadı gecikmesi (tek kaynak), Weekly Recap 21–25 Ara (bulunamadı)
+- Not: haber/kod siteleri bu oturumda doğrudan açılamadı (proxy engeli); arama alıntıları kullanıldı
