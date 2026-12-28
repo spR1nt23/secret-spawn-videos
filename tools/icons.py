@@ -878,6 +878,48 @@ def snowman(size):
 ICONS.update(firework=firework, snowman=snowman)
 
 
+def volleyball(size):
+    im, d = _canvas()
+    # three-panel volleyball: curved seams from the centre, coloured panels
+    ell(d, [70, 70, 442, 442], (255, 255, 255))
+    base = Image.new('RGBA', im.size, (0, 0, 0, 0)); bd = ImageDraw.Draw(base)
+    cols = [(255, 214, 64), (80, 178, 255), (255, 255, 255)]
+    def seam(a0, off):  # spiral from the centre to the rim
+        return [(256 + r * math.cos(a0 + r / 186 * 0.95 + off * r / 186), 256 + r * math.sin(a0 + r / 186 * 0.95 + off * r / 186))
+                for r in range(0, 183, 6)]
+    third = 2 * math.pi / 3
+    for i in range(3):
+        a, b = seam(i * third, 0), seam((i + 1) * third, 0)
+        e0, e1 = i * third + 0.95, (i + 1) * third + 0.95
+        rim = [(256 + 182 * math.cos(e0 + (e1 - e0) * k / 30), 256 + 182 * math.sin(e0 + (e1 - e0) * k / 30)) for k in range(31)]
+        bd.polygon(P(a + rim + b[::-1]), fill=cols[i])
+    im.alpha_composite(base); d = ImageDraw.Draw(im)
+    for i in range(3):
+        for off in (0, 0.62, 1.28):
+            pts = seam(i * third, off)
+            d.line(P(pts if off == 0 else pts[8:]), fill=OUT, width=10 * S, joint='curve')
+    d.ellipse(B([70, 70, 442, 442]), outline=OUT, width=14 * S)
+    return _fin(im, size)
+
+
+def motorbike(size):
+    im, d = _canvas()
+    for x in (120, 392):
+        ell(d, [x - 78, 262, x + 78, 418], (60, 62, 84))
+        ell(d, [x - 32, 308, x + 32, 372], (200, 205, 225), w=10)
+    d.line(P([(392, 340), (330, 150)]), fill=OUT, width=30 * S)
+    d.line(P([(392, 340), (330, 150)]), fill=(200, 205, 225), width=14 * S)
+    d.line(P([(335, 160), (278, 132)]), fill=OUT, width=24 * S)
+    poly(d, [(120, 340), (190, 235), (330, 235), (290, 350)], (110, 115, 145))
+    poly(d, [(205, 178), (330, 160), (356, 232), (300, 268), (190, 262)], (240, 60, 70))
+    poly(d, [(60, 190), (205, 200), (225, 246), (110, 250)], (40, 36, 60))
+    ell(d, [338, 150, 400, 212], (255, 226, 100), w=10)
+    return _fin(im, size)
+
+
+ICONS.update(volleyball=volleyball, motorbike=motorbike)
+
+
 if __name__ == '__main__':
     rows = (len(ICONS) + 6) // 7
     sheet = Image.new('RGBA', (300 * 7, 300 * rows), (60, 40, 90, 255))

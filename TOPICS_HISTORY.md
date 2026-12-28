@@ -538,3 +538,19 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikon yok
 - Takip adayları: Volleyball Legends Update 102 `ENCHO_IS_BACK`/`BYE_2026`/`SERVERS_ARE_SUFFERING` (Destructoid + Roonby; diğer listeler doğrulamıyor, verilmedi), RUNAWAYS `XMAS` (tek kaynak), Pixel Blade / Pixel Shinobi / Pixel Smash / TELEKINETIC `MERRYCHRISTMAS` (tek kaynak), Four Blues `YORUXCRYM`, Shinobi Origins `SNOWNOW`/`ICEKINGANDSANTA`, RIVALS `FREE212` (çıkmadı), RIVALSMAS bitişi 8 Oca 9 PM ET, Grow a Garden Christmas Tree hasadı gecikmesi (tek kaynak), Weekly Recap 21–25 Ara (bulunamadı)
 - Not: haber/kod siteleri bu oturumda doğrudan açılamadı (proxy engeli); arama alıntıları kullanıldı
+
+## 2026-12-29
+- Panel yönlendirmesi: short1 kod Short'u (ilk karede "20 FREE LUCKY SPINS" + kod), short2 tarih/ödül Short'u ("FREE New Year Stuff: 3 Dates"), short3 kod Short'u (yılbaşı kodları); uzun video "Roblox News Today: <A>, <B> & N New Codes" kalıbında
+- Sol's RNG XMAS güncellemesi (rosenberryrooms + ofzenandcomputing + progameguides): 26 Ara canlı, 9 sınırlı aura, Snowy varsayılan biyom, Christmas Roulette, 3. yıl dönümü iksiri (2x Total Luck), bitiş açıklanmadı (sadece uzun)
+- Adopt Me (takip; allthings.how + bloxultra + fandom wiki + outputlag): final hafta sonu 1–4 Oca +%20 Gingerbread, Winter Wagon 4–8 Oca ("guides list"; bazı eski rehberler bitişi 2 Oca diyor) (short2 + uzun)
+- Brookhaven yılbaşı (takip; resmi Roblox etkinlik sayfası): 30 Ara 2 PM ET → 7 Oca; saatlik top düşüşü + havai fişek, bedava parti evi, advent takviminde New Years 2027 eşyaları + motosiklet (short2 + uzun)
+- Giftsplosion finali (takip): 31 Ara 12 PM ET, son hediyeler (short2 + uzun)
+- Kodlar:
+  - Volleyball Legends Update 102 (26 Ara): `DAILY_RETURNS`, `ENCHO_IS_BACK`, `SERVERS_ARE_SUFFERING` (5'er Lucky Style Spin), `BYE_2026` (5 Lucky Ability Spin) (level 15; dexerto + twinfinite + destructoid + progameguides + fossbytes; 2 Oca bitiş tek kaynak) (short1 + uzun)
+  - Anime Incursions `NEWYEARS!` (50 Reroll + 2.000 Gem; supercheats + mrguider), `GILGBUFF` (15.000 New Years Token; level 5; supercheats + progameguides) (short3 + uzun)
+  - Drop An Egg To The Core `2027` (3 Super Lucky Drop + Firework Egg; ggrecon, ödülsüz clashiverse) (sadece short3)
+  - Fisch `ImSoRed` (Fire Nevermoor skin), `ImSoGreen` (Spectral Nevermoor skin) (Rod of the Nevermoor gerekli; wiki: 31 Ara 12 PM ET bitiyor) (sadece uzun)
+- Liste: Brookhaven yılbaşı 30 Ara, Giftsplosion finali 31 Ara, Steal An Egg biyom 1 Oca, Grow a Garden sonraki güncelleme 2 Oca 4:30 PM ET
+- Yeni ikonlar: `volleyball`, `motorbike`; render.py: Short'ta isteğe bağlı `code` alanı kodu ilk karede gösterir, outro daireleri 4 maddede ortalanır
+- Takip adayları: Steal a Brainrot yılbaşı admin abuse (31 Ara 12 PM ET; tek YouTube videosu), Grow a Garden New Year's Event 2027 (31 Ara; sadece fan wiki, saat yok), Adopt Me admin abuse 2 Oca 12 PM ET, Sol's RNG `XMAS2026`/`WinterUPD` (ödül çelişkili), Pixel Shinobi `5100LIKES`/`MERRYSHINOBI`/`PASTTHECAP`, Stand Out `300KLIKESWOWREALEU` (level 25), Untitled Boxing Game `ubgmas` (ödül çelişkili), Drop An Egg `DIGDEEP`, RIVALS `FREE212` (çıkmadı), Volleyball Legends Update 103 (~2 Oca)
+- Not: haber/kod siteleri bu oturumda doğrudan açılamadı (DNS/proxy engeli); arama alıntıları kullanıldı

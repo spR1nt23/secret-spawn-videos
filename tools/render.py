@@ -272,6 +272,8 @@ def build_short_scene(sc, meta, W, H, items_acc):
         els.append(El(lines, W / 2, 760, -1.0))  # fully visible on frame 0 (hook)
         tag = label_box(meta['tag'], F(LILITA, 66), WHITE, RED, 34, 104, r=22, outline=DARK, ow=5)
         els.append(El(tag, W / 2, 760 + lines.height / 2 + 90, -1.0))
+        if meta.get('code'):  # optional: show the first code already on frame 0
+            els.append(El(code_box(meta['code'], 110, A, maxw=980), W / 2, 760 + lines.height / 2 + 260, -1.0, pulse=1))
     elif sc['type'] == 'item':
         els.append(El(circle_num('#%d' % sc['n'], 95, A, 120), W / 2, 380, 0.0))
         els.append(El(label_box(sc['game'], F(LILITA, 50), WHITE, (12, 10, 24, 215), 30, 78, r=12), W / 2, 545, 0.1))
@@ -288,7 +290,7 @@ def build_short_scene(sc, meta, W, H, items_acc):
         q = fit_lines(sc['q'], 200, 9, 980, lh=0.9)
         els.append(El(q, W / 2, 720, 0.0))
         for i, c in enumerate(items_acc):
-            els.append(El(circle_num(i + 1, 82, ACC[c], 120), W / 2 + (i - 1) * 215, 1020, 0.2 + i * 0.12, pulse=1))
+            els.append(El(circle_num(i + 1, 82, ACC[c], 120), W / 2 + (i - (len(items_acc) - 1) / 2) * 215, 1020, 0.2 + i * 0.12, pulse=1))
     return els
 
 
