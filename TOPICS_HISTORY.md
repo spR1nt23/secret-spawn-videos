@@ -551,6 +551,7 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
   - Drop An Egg To The Core `2027` (3 Super Lucky Drop + Firework Egg; ggrecon, ödülsüz clashiverse) (sadece short3)
   - Fisch `ImSoRed` (Fire Nevermoor skin), `ImSoGreen` (Spectral Nevermoor skin) (Rod of the Nevermoor gerekli; wiki: 31 Ara 12 PM ET bitiyor) (sadece uzun)
 - Liste: Brookhaven yılbaşı 30 Ara, Giftsplosion finali 31 Ara, Steal An Egg biyom 1 Oca, Grow a Garden sonraki güncelleme 2 Oca 4:30 PM ET
+- Düzeltme: short2'de Adopt Me tarihi "guides list / not official yet", short3'te `2027` ödülü "listed as" diye yumuşatıldı
 - Yeni ikonlar: `volleyball`, `motorbike`; render.py: Short'ta isteğe bağlı `code` alanı kodu ilk karede gösterir, outro daireleri 4 maddede ortalanır
 - Takip adayları: Steal a Brainrot yılbaşı admin abuse (31 Ara 12 PM ET; tek YouTube videosu), Grow a Garden New Year's Event 2027 (31 Ara; sadece fan wiki, saat yok), Adopt Me admin abuse 2 Oca 12 PM ET, Sol's RNG `XMAS2026`/`WinterUPD` (ödül çelişkili), Pixel Shinobi `5100LIKES`/`MERRYSHINOBI`/`PASTTHECAP`, Stand Out `300KLIKESWOWREALEU` (level 25), Untitled Boxing Game `ubgmas` (ödül çelişkili), Drop An Egg `DIGDEEP`, RIVALS `FREE212` (çıkmadı), Volleyball Legends Update 103 (~2 Oca)
 - Not: haber/kod siteleri bu oturumda doğrudan açılamadı (DNS/proxy engeli); arama alıntıları kullanıldı
