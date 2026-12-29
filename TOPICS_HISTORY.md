@@ -555,3 +555,19 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikonlar: `volleyball`, `motorbike`; render.py: Short'ta isteğe bağlı `code` alanı kodu ilk karede gösterir, outro daireleri 4 maddede ortalanır
 - Takip adayları: Steal a Brainrot yılbaşı admin abuse (31 Ara 12 PM ET; tek YouTube videosu), Grow a Garden New Year's Event 2027 (31 Ara; sadece fan wiki, saat yok), Adopt Me admin abuse 2 Oca 12 PM ET, Sol's RNG `XMAS2026`/`WinterUPD` (ödül çelişkili), Pixel Shinobi `5100LIKES`/`MERRYSHINOBI`/`PASTTHECAP`, Stand Out `300KLIKESWOWREALEU` (level 25), Untitled Boxing Game `ubgmas` (ödül çelişkili), Drop An Egg `DIGDEEP`, RIVALS `FREE212` (çıkmadı), Volleyball Legends Update 103 (~2 Oca)
 - Not: haber/kod siteleri bu oturumda doğrudan açılamadı (DNS/proxy engeli); arama alıntıları kullanıldı
+
+## 2026-12-30
+- Panel yönlendirmesi: short1 kod Short'u (ilk karede "120 FREE REROLLS" + kod), short2 "31 Aralık'ta açılan kod" Short'u (Fish It), short3 Blox Fruits kod + bedava meyve Short'u; uzun video "Roblox News Today: <A>, <B> & N New Codes" kalıbında
+- Steal An Egg biyomu (takip; gamertagmythras + outputlag + timesaver): Roblox listesi 27 Ara'da 1 Oca → 2 Oca 10 AM ET olarak değişti; stealanegg.net hâlâ 1 Oca diyor → "some sites still show the old date"; takas için tarih yok (sadece uzun)
+- Blox Fruits Christmas (takip; gamingroute + ofzenandcomputing + rosenberryrooms + allthings.how): bedava meyve 30 Ara 12 AM ET'den itibaren 4 saatte bir, etkinlik 4 Oca 12 AM ET bitiyor, gacha 15 Oca'ya kadar (gacha fiyatı 250/500 çelişkili → verilmedi) (short3 + uzun)
+- 2027 avatar eşyaları (Roblox katalog sayfaları + Rolimon's + fandom + vgtimes): 5 yılbaşı eşyası, Ocak'ta hediye kartıyla, bedava değil (sadece uzun)
+- Kodlar:
+  - Fish It `NEWYEARS27` (2027 Firework Crown; rehberlere göre 31 Ara'da açılıyor; saat yok) (short2; uzunda haber olarak), `CHRISTMAS26` (Candy Cane Halo; level 10, bazı oyuncular 11 diyor) (sadece short2)
+  - Kizuna `LATECHRISTMAS` (120 Reroll) (short1 + uzun)
+  - Shinobi Origins `100KMEMBERS` (100 Spin + 10K Candy Canes + 15 dk 2x Luck/Drops) (short1 + uzun), `700KVISITS` (50 Spin + 30 dk 2x Luck + 1 saat 2x Drops) (sadece uzun)
+  - Parasitized `GRIPMAS` (100 Reroll + 100 Trait + 300 Cookie; 31 Ara bitiş tek kaynak) (short1 + uzun), `LATECHRISTMAS` ve `HAPPYLATEBDAYCAM` (50'şer Reroll) (sadece uzun)
+  - Blox Fruits `EASTEREXP` (20 dk 2x EXP; Mart 2026 kodu), `KITT_RESET` (stat reset) (sadece short3)
+- Liste: Giftsplosion finali 31 Ara, Fish It taç kodu 31 Ara, Steal An Egg biyom 2 Oca, Blox Fruits Christmas bitişi 4 Oca
+- Yeni ikon: `halo`
+- Takip adayları: Fish It `NEWYEARS27` gerçekten açıldı mı, Steal a Brainrot yılbaşı (outputlag'a göre listelenmiş etkinlik yok), Bed Battles 500 Coins (31 Ara 3 PM ET, tek kaynak), Blox Fruits `UPD16`/`XMASEXP`/`XMASRESET` (çelişkili), Gakuran `CHRISTMASPT2`/`BLESSEVERYONEUP` (ödül çelişkili), Grimwilds `50KLIKES`/`GRIMSMAS` (miktar belirsiz), Grow a Garden 2 Oca güncellemesi (içerik yok), RIVALS sonraki güncelleme (Ocak, söylenti)
+- Not: haber/kod siteleri bu oturumda doğrudan açılamadı (DNS engeli); arama alıntıları kullanıldı; kodlar oyunda denenmedi

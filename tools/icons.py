@@ -920,6 +920,23 @@ def motorbike(size):
 ICONS.update(volleyball=volleyball, motorbike=motorbike)
 
 
+def halo(size):
+    im, d = _canvas()
+    # floating crown halo with firework sparks
+    d.ellipse(B([66, 300, 446, 440]), outline=OUT, width=58 * S)
+    d.ellipse(B([80, 314, 432, 426]), outline=(255, 214, 64), width=30 * S)
+    poly(d, [(120, 330), (92, 170), (186, 236), (256, 110), (326, 236), (420, 170), (392, 330)], (255, 190, 50))
+    rrect(d, [116, 300, 396, 352], 16, (255, 226, 110), w=12)
+    for x, y, c in ((92, 160, (255, 90, 120)), (256, 98, (90, 200, 255)), (420, 160, (150, 240, 110))):
+        ell(d, [x - 28, y - 28, x + 28, y + 28], c, w=11)
+    for x, c in ((186, (255, 90, 120)), (256, (90, 200, 255)), (326, (150, 240, 110))):
+        ell(d, [x - 15, 311, x + 15, 341], c, w=7)
+    return _fin(im, size)
+
+
+ICONS.update(halo=halo)
+
+
 if __name__ == '__main__':
     rows = (len(ICONS) + 6) // 7
     sheet = Image.new('RGBA', (300 * 7, 300 * rows), (60, 40, 90, 255))
