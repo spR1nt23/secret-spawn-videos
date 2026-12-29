@@ -568,6 +568,7 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
   - Parasitized `GRIPMAS` (100 Reroll + 100 Trait + 300 Cookie; 31 Ara bitiş tek kaynak) (short1 + uzun), `LATECHRISTMAS` ve `HAPPYLATEBDAYCAM` (50'şer Reroll) (sadece uzun)
   - Blox Fruits `EASTEREXP` (20 dk 2x EXP; Mart 2026 kodu), `KITT_RESET` (stat reset) (sadece short3)
 - Liste: Giftsplosion finali 31 Ara, Fish It taç kodu 31 Ara, Steal An Egg biyom 2 Oca, Blox Fruits Christmas bitişi 4 Oca
+- Düzeltme: short2 ve uzunda `NEWYEARS27` tarihi ve ödülü "guides say / not official yet" diye atıflı hâle getirildi
 - Yeni ikon: `halo`
 - Takip adayları: Fish It `NEWYEARS27` gerçekten açıldı mı, Steal a Brainrot yılbaşı (outputlag'a göre listelenmiş etkinlik yok), Bed Battles 500 Coins (31 Ara 3 PM ET, tek kaynak), Blox Fruits `UPD16`/`XMASEXP`/`XMASRESET` (çelişkili), Gakuran `CHRISTMASPT2`/`BLESSEVERYONEUP` (ödül çelişkili), Grimwilds `50KLIKES`/`GRIMSMAS` (miktar belirsiz), Grow a Garden 2 Oca güncellemesi (içerik yok), RIVALS sonraki güncelleme (Ocak, söylenti)
 - Not: haber/kod siteleri bu oturumda doğrudan açılamadı (DNS engeli); arama alıntıları kullanıldı; kodlar oyunda denenmedi

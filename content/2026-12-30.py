@@ -1,6 +1,6 @@
 # Secret Spawn - 30 Dec 2026 content (Wednesday)
 # Panel note: code or FREE in the first frame; reward in the first sentence; popular games + calendar; outro asks for codes that don't work.
-# short1 codes (3 games), short2 Fish It New Year code (locked until Dec 31), short3 Blox Fruits codes + free fruit.
+# short1 codes (3 games), short2 Fish It New Year code (guides say Dec 31, not official), short3 Blox Fruits codes + free fruit.
 # Sources (checked 29 Dec 2026; sites were not fetchable from this machine, so web search snippets were used; no code was tried in game):
 #  Kizuna LATECHRISTMAS (120 Rerolls): kizunahigh.com/codes, destructoid, progameguides (Dec 28), supercheats.
 #    MERRYCHRISTMAS/RIPMYWIFI: official page says expired -> not used.
@@ -38,13 +38,13 @@ SHORTS = {
     "vo": "If a code *doesn't* work, *comment* which one. Now go *reroll*!"},
   ]},
  "short2": {
-  "title_lines": [("FREE CROWN", "yellow"), ("LOCKED CODE", "white")], "tag": "UNLOCKS DEC 31", "code": "NEWYEARS27",
+  "title_lines": [("FREE 2027", "yellow"), ("CROWN CODE?", "white")], "tag": "GUIDES SAY DEC 31", "code": "NEWYEARS27",
   "scenes": [
    {"type": "intro", "bg": "blue", "acc": "yellow",
-    "vo": "This code gets you a *free* crown, but it *won't* work until December *thirty first*!"},
-   {"type": "item", "n": 1, "bg": "purple", "acc": "yellow", "game": "FISH IT", "icon": "halo", "badge": "DEC 31",
+    "vo": "Guides say this *free* twenty twenty seven *crown* code goes live December *thirty first*!"},
+   {"type": "item", "n": 1, "bg": "purple", "acc": "yellow", "game": "FISH IT", "icon": "halo", "badge": "NOT OFFICIAL YET",
     "title": "2027 FIREWORK CROWN", "code": "NEWYEARS27",
-    "vo": "It's for *Fish It*. Guides say *New Years twenty seven* unlocks a *firework crown* halo."},
+    "vo": "It's for *Fish It*. *New Years twenty seven* is listed as a *firework crown* halo, but that's *not* official yet."},
    {"type": "item", "n": 2, "bg": "red", "acc": "orange", "game": "FISH IT", "icon": "gift", "badge": "LISTED NOW",
     "title": "CANDY CANE HALO", "code": "CHRISTMAS26",
     "vo": "Can't wait? *Christmas twenty six* is already listed as *active*, for a *candy cane* halo."},
@@ -87,10 +87,10 @@ LONG = {
    "title": "FREE FRUIT SLOWS DOWN",
    "bullets": ["CHRISTMAS DAY: EVERY HOUR", "FROM DEC 30: EVERY 4 HOURS", "EVENT ENDS JAN 4, 12 AM ET", "WINTER GACHA OPEN UNTIL JAN 15"],
    "vo": "Number *two*. *Blox Fruits* is still giving away free fruit at the big *Christmas tree*, just not as often. It started at one every *hour*. As of December *thirtieth*, guides say it's one every *four* hours. The event closes January *fourth*, at *midnight* Eastern. The winter *gacha* stays open until the *fifteenth*, but the other candy shops close with the event. So spend your *candy*."},
-  {"type": "item", "n": 3, "bg": "blue", "acc": "orange", "game": "2027 AVATAR ITEMS", "icon": "halo", "badge": "DEC 31",
+  {"type": "item", "n": 3, "bg": "blue", "acc": "orange", "game": "2027 AVATAR ITEMS", "icon": "halo", "badge": "2027",
    "title": "NEW YEAR ITEMS",
-   "bullets": ["FISH IT: NEWYEARS27, FROM DEC 31", "REWARD: 2027 FIREWORK CROWN", "GIFT CARD ITEMS: JANUARY", "THOSE ONES ARE NOT FREE"],
-   "vo": "Number *three*. Twenty twenty seven items are coming. The *free* one is in *Fish It*. Guides say the code *New Years twenty seven* starts working on December *thirty first*, and it gives you a *firework crown*. Roblox also uploaded *five* New Year items for your avatar, like a party *capybara*. But those come with *gift cards* in January, so they're *not* free."},
+   "bullets": ["GUIDES SAY: FISH IT CODE ON DEC 31", "NEWYEARS27: LISTED AS A CROWN", "GIFT CARD ITEMS: JANUARY", "THOSE ONES ARE NOT FREE"],
+   "vo": "Number *three*. Twenty twenty seven items are coming. A *free* one could be in *Fish It*. Guides say the code *New Years twenty seven* starts working on December *thirty first*, for a *firework crown*, but that's *not* official yet. Roblox also uploaded *five* New Year items for your avatar, like a party *capybara*. But those come with *gift cards* in January, so they're *not* free."},
   {"type": "item", "n": 4, "bg": "violet", "acc": "yellow", "game": "SHINOBI ORIGINS", "icon": "scroll", "badge": "2 CODES",
    "title": "150 FREE SPINS", "code": "700KVISITS",
    "bullets": ["100KMEMBERS: 100 SPINS + 2X LUCK", "700KVISITS: 50 SPINS + 2X LUCK", "JOIN ANIME CORE STUDIO FIRST"],
@@ -104,9 +104,9 @@ LONG = {
    "bullets": ["LATECHRISTMAS: 120 REROLLS", "STUDENT MENU, THEN CODES"],
    "vo": "Number *six*. *Kizuna* uses the same word, *late Christmas*, but here it's worth a *hundred twenty* rerolls. Open the *student menu* and tap *codes*."},
   {"type": "list", "bg": "navy", "acc": "yellow", "head": "THIS WEEK",
-   "rows": [("GIFTSPLOSION FINALE", "DEC 31, 12 PM ET"), ("FISH IT CROWN CODE", "DEC 31"),
+   "rows": [("GIFTSPLOSION FINALE", "DEC 31, 12 PM ET"), ("FISH IT CROWN CODE", "GUIDES SAY DEC 31"),
             ("STEAL AN EGG BIOME", "JAN 2, 10 AM ET"), ("BLOX FRUITS XMAS ENDS", "JAN 4, 12 AM ET")],
-   "vo": "Save these *dates*. Giftsplosion ends on the *thirty first*, the same day as the *Fish It* crown. *Steal An Egg* is January *second*, and Blox Fruits *Christmas* closes on the *fourth*."},
+   "vo": "Save these *dates*. Giftsplosion ends on the *thirty first*, and guides list the *Fish It* crown for that day too. *Steal An Egg* is January *second*, and Blox Fruits *Christmas* closes on the *fourth*."},
   {"type": "outro", "bg": "purple", "acc": "yellow", "q": [("BEST ROBLOX GAME", "white"), ("OF 2026?", "yellow")],
    "vo": "What was your *best* Roblox game of *twenty twenty six*? Comment it, and tell me if a code *doesn't* work. *Subscribe* to *Secret Spawn*, and see you *tomorrow*."},
  ]}
@@ -114,7 +114,7 @@ LONG = {
 CODES_DESC = ("Shinobi Origins: 100KMEMBERS (100 Spins, 10,000 Candy Canes, 15 min 2x Luck + 2x Drops), 700KVISITS (50 Spins, 30 min 2x Luck, 1 hour 2x Drops, 15,000 Candy Canes) - finish or skip the tutorial and join the Anime Core Studio group\n"
               "Parasitized: GRIPMAS (100 Rerolls, 100 Trait Rolls, 300 Cookies), LATECHRISTMAS (50 Rerolls, 25 Trait Rolls, 200 Cookies), HAPPYLATEBDAYCAM (50 Rerolls, 25 Trait Rolls, 50,000 Yen)\n"
               "Kizuna: LATECHRISTMAS (120 Rerolls)\n"
-              "Coming December 31 - Fish It: NEWYEARS27 (2027 Firework Crown, according to guides)")
+              "Not live yet - Fish It: NEWYEARS27 (guides say 2027 Firework Crown from December 31; no official confirmation found)")
 _F = "\n\nSubscribe to Secret Spawn for daily Roblox news!\n\n"
 _C = "\n\nCodes may expire at any time, so redeem them fast! Comment if a code doesn't work."
 
@@ -125,12 +125,12 @@ UPLOAD = {
             "tags": ["roblox", "roblox codes", "kizuna codes", "shinobi origins codes", "parasitized codes", "shorts"]},
  "long": {"file": "SS_2026-12-30_2300_Long_StealAnEggDate", "schedule_ist": "2026-12-30 23:00",
           "title": "Roblox News Today: Steal An Egg Date Change, Blox Fruits & 6 New Codes 🚨 #roblox",
-          "description": "Today's Roblox news: the new Steal An Egg biome is now listed for January 2 at 10 AM ET instead of January 1. Blox Fruits free fruit from the Christmas tree now comes every 4 hours, and the event ends January 4. New Year 2027 items are on the way, including a Fish It crown code that guides say starts working on December 31. Plus 6 new codes for Shinobi Origins, Parasitized and Kizuna.\n\nChapters:\n0:00 Intro\n0:11 Steal An Egg New Date\n0:35 Blox Fruits Free Fruit Change\n0:58 New Year 2027 Items\n1:20 Shinobi Origins Codes\n1:31 Parasitized + Kizuna Codes\n1:50 This Week\n2:02 Outro\n\nCodes in this video:\n" + CODES_DESC + _C + " Event times are in Eastern Time and can change." + _F + "#roblox #robloxnews #robloxcodes #robloxupdate",
+          "description": "Today's Roblox news: the new Steal An Egg biome is now listed for January 2 at 10 AM ET instead of January 1. Blox Fruits free fruit from the Christmas tree now comes every 4 hours, and the event ends January 4. New Year 2027 items are on the way, and guides say a Fish It crown code starts working on December 31 (no official confirmation found). Plus 6 new codes for Shinobi Origins, Parasitized and Kizuna.\n\nChapters:\n0:00 Intro\n0:11 Steal An Egg New Date\n0:35 Blox Fruits Free Fruit Change\n0:58 New Year 2027 Items\n1:22 Shinobi Origins Codes\n1:32 Parasitized + Kizuna Codes\n1:52 This Week\n2:04 Outro\n\nCodes in this video:\n" + CODES_DESC + _C + " Event times are in Eastern Time and can change." + _F + "#roblox #robloxnews #robloxcodes #robloxupdate",
           "tags": ["roblox", "roblox news", "roblox update", "roblox codes", "roblox studio", "secret spawn", "roblox news today", "steal an egg", "steal an egg new biome", "blox fruits", "blox fruits christmas", "fish it codes", "shinobi origins codes", "parasitized codes", "kizuna codes", "roblox new year 2027"],
           "language": "English", "category": "Gaming"},
  "short2": {"file": "SS_2026-12-31_0100_Short_LockedCrownCode", "schedule_ist": "2026-12-31 01:00",
-            "title": "FREE 2027 Crown Code Unlocks Dec 31! 👑 Fish It #roblox #shorts",
-            "description": "Fish It codes for 2 halos:\nNEWYEARS27 (2027 Firework Crown) - guides say it starts working on December 31, so it will fail before that\nCHRISTMAS26 (Candy Cane Halo) - listed as active now\n\nOpen the Shop and scroll to the code box. You need level 10 (some players report level 11)." + _C + _F + "#roblox #robloxcodes #fishit #shorts",
+            "title": "Fish It's FREE 2027 Crown Code? Guides Say Dec 31 👑 #roblox #shorts",
+            "description": "Fish It codes listed for 2 halos:\nNEWYEARS27 (2027 Firework Crown) - guides say it starts working on December 31; no official confirmation found, so the date and reward could change\nCHRISTMAS26 (Candy Cane Halo) - listed as active now\n\nOpen the Shop and scroll to the code box. You need level 10 (some players report level 11)." + _C + _F + "#roblox #robloxcodes #fishit #shorts",
             "tags": ["roblox", "roblox codes", "fish it codes", "fish it", "roblox new year", "shorts"]},
  "short3": {"file": "SS_2026-12-31_0300_Short_BloxFruits2xExp", "schedule_ist": "2026-12-31 03:00",
             "title": "FREE 2x EXP in Blox Fruits! 2 Codes + a Free Fruit 🍈 #roblox #shorts",
