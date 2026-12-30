@@ -937,6 +937,23 @@ def halo(size):
 ICONS.update(halo=halo)
 
 
+def planet(size):
+    im, d = _canvas()
+    # ringed planet with small stars (own design)
+    ell(d, [116, 116, 396, 396], (150, 110, 240))
+    for bb, c in (([170, 180, 230, 226], (120, 82, 210)), ([270, 160, 316, 194], (120, 82, 210)), ([290, 320, 340, 356], (120, 82, 210))):
+        d.ellipse(B(bb), fill=c)
+    # front half of the ring
+    d.arc(B([24, 206, 488, 326]), 0, 180, fill=OUT, width=52 * S)
+    d.arc(B([36, 218, 476, 314]), 0, 180, fill=(255, 206, 70), width=26 * S)
+    for x, y, c in ((70, 110, (255, 226, 110)), (440, 90, (110, 230, 160)), (430, 420, (255, 110, 160))):
+        ell(d, [x - 20, y - 20, x + 20, y + 20], c, w=9)
+    return _fin(im, size)
+
+
+ICONS.update(planet=planet)
+
+
 if __name__ == '__main__':
     rows = (len(ICONS) + 6) // 7
     sheet = Image.new('RGBA', (300 * 7, 300 * rows), (60, 40, 90, 255))

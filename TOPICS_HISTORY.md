@@ -572,3 +572,20 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikon: `halo`
 - Takip adayları: Fish It `NEWYEARS27` gerçekten açıldı mı, Steal a Brainrot yılbaşı (outputlag'a göre listelenmiş etkinlik yok), Bed Battles 500 Coins (31 Ara 3 PM ET, tek kaynak), Blox Fruits `UPD16`/`XMASEXP`/`XMASRESET` (çelişkili), Gakuran `CHRISTMASPT2`/`BLESSEVERYONEUP` (ödül çelişkili), Grimwilds `50KLIKES`/`GRIMSMAS` (miktar belirsiz), Grow a Garden 2 Oca güncellemesi (içerik yok), RIVALS sonraki güncelleme (Ocak, söylenti)
 - Not: haber/kod siteleri bu oturumda doğrudan açılamadı (DNS engeli); arama alıntıları kullanıldı; kodlar oyunda denenmedi
+
+## 2026-12-31
+- Panel yönlendirmesi: short1 kod Short'u (ilk karede "15 FREE LUCKY SPINS" + `2027SOON`), short2 "31 Aralık'ta oyna, bedava skin al" Short'u (Build an Engine), short3 "Yılbaşı günü 3 bedava ödül" Short'u; uzun video "Roblox News Today: <A>, <B> & N New Codes" kalıbında
+- Brookhaven yılbaşı (takip; resmi Roblox etkinlik sayfası + nerdschalk + outputlag + endgametools): Winter Festival'de saat başı top düşüşü + havai fişek, bedava parti evi, takvimde motosiklet; 7 Oca'ya kadar (sadece uzun)
+- Grow a Garden Christmas Tree hasadı (outputlag + fandom wiki): 26 Ara'dan ertelendi, rehberler 1 Oca 4:30 PM ET bekliyor; büyük ağaç = daha iyi ödül; sonraki güncelleme 2 Oca 4:30 PM ET (short3 + uzun)
+- Toilet Tower Defense yılbaşı (Roblox sayfası + outputlag): bedava kasalar, 31 Ara 2 PM ET → 1 Oca 11:59 PM ET (bitiş tek rehber) (short3 + uzun)
+- Grow a Planet (Roblox etkinlik + badge sayfası + outputlag): bedava 2027 aurası, 31 Ara 12 PM ET → 3 Oca 6:59 PM ET (short3 + uzun)
+- Build an Engine yılbaşı (Roblox sayfası + outputlag + buildanengine.wiki): 31 Ara'da oynayana havai fişek egzoz skini, 1 Oca 2x cash (short2 + uzun)
+- Kodlar:
+  - Mugen `2027SOON` (15 Lucky Spin + 50K Yen; beebom + progameguides) (short1 + uzun), `ICEISCOMING` (10 Spin + 25K Yen), `ITSICETIME` (10 Spin + 20K Yen) (sadece uzun) (Pure Pure grubu şart; destructoid yalnızca `ICEISCOMING`'i listeliyor)
+  - Operation Z-Day `15KDC` (2 Elite Implant Case + 30K Credits) (short1 + uzun), `1MFAVORITES` (1 Mythic + 1 Elite Implant Case) (sadece uzun)
+  - Heaven Incremental `NEWYEARSOON` (150.000x Title Luck, 1 roll) (sadece short1)
+  - Build an Engine `HAPPYHOLIDAYS` (30 dk 2x Coins; Roblox sayfasında da var), `1MVISITS` (Race Crate; gamerant "2x Coins" diyor → "most guides") (short2 + uzun)
+- Liste: GaG ağaç hasadı 1 Oca, TTD kasaları 1 Oca, Steal An Egg biyom 2 Oca, GaG güncelleme 2 Oca
+- Yeni ikon: `planet`
+- Takip adayları: Mugen `JAPANDAYZ3` (tek kaynak), 30 Floors Up `2027` (tek kaynak, 2 Oca'ya kadar), Anime Incursions `SORRYFORBUG!` (ödül tek kaynak) / `DOOMSDAY!` (25 Reroll + 20 Stat Cube), Anime Guardians X `NEWYEAR` (tek kaynak), Kalye `BAGONGTAON`/`PASKO` (çete temalı oyun, verilmedi), Build an Engine `5MVISITS` (ödül çelişkili), Thrift Off `MERRYTHRIFT` (çelişkili), Fish It `NEWYEARS27` gerçekten açıldı mı, Bed Battles 500 Coins (saat çelişkili), Steal a Brainrot yılbaşı (listelenmiş etkinlik yok), Adopt Me Winter Wagon 4 Oca 11:05 AM ET, Avatar Joint Upgrade 18 Şub 2027 (doğrulanmadı)
+- Not: haber/kod siteleri bu oturumda doğrudan açılamadı (DNS engeli); arama alıntıları kullanıldı; kodlar oyunda denenmedi
