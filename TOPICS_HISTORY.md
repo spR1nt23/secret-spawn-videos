@@ -589,3 +589,19 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Yeni ikon: `planet`
 - Takip adayları: Mugen `JAPANDAYZ3` (tek kaynak), 30 Floors Up `2027` (tek kaynak, 2 Oca'ya kadar), Anime Incursions `SORRYFORBUG!` (ödül tek kaynak) / `DOOMSDAY!` (25 Reroll + 20 Stat Cube), Anime Guardians X `NEWYEAR` (tek kaynak), Kalye `BAGONGTAON`/`PASKO` (çete temalı oyun, verilmedi), Build an Engine `5MVISITS` (ödül çelişkili), Thrift Off `MERRYTHRIFT` (çelişkili), Fish It `NEWYEARS27` gerçekten açıldı mı, Bed Battles 500 Coins (saat çelişkili), Steal a Brainrot yılbaşı (listelenmiş etkinlik yok), Adopt Me Winter Wagon 4 Oca 11:05 AM ET, Avatar Joint Upgrade 18 Şub 2027 (doğrulanmadı)
 - Not: haber/kod siteleri bu oturumda doğrudan açılamadı (DNS engeli); arama alıntıları kullanıldı; kodlar oyunda denenmedi
+
+## 2027-01-01
+- Panel yönlendirmesi: short1 kod Short'u (ilk karede "FREE 2027 DTI ITEMS" + `HAPPY2027`), short2 "2 Ocak'ta bedava hediyeler, 3 saat" Short'u, short3 tek oyunluk kod Short'u (Fuse a Spell); uzun video "Roblox News Today: <A>, <B> & N New Codes" kalıbında
+- Adopt Me final hafta sonu (takip; allthings.how + outputlag + mobstersdaily): 1 Oca 11:05 AM ET → 4 Oca 10:45 AM ET +%20 Gingerbread, Winter Wagon 4–8 Oca, sonra kalan Gingerbread silinir (nerdschalk etkinlik bitişini 1 Oca diyor → "guides list") (sadece uzun)
+- Grow a Garden ağaç hasadı (takip; outputlag): 1 Oca 4:30 PM ET bekleniyor, Christmas 2 Oca'da bitiyor, sonraki güncelleme 2 Oca 4:30 PM ET (fandom wiki) (short2 güncelleme + uzun)
+- Pet Simulator 99 yılbaşı (player.one + outputlag): 31 Ara 12 PM ET başladı, Party Crown petleri; bitiş 2 Oca 12 PM ET (tek rehber); Update 109 2 Oca 12 PM ET (biggames.io) (short2 + uzun)
+- Throw An Egg Into Space New Year Admin Abuse (Roblox etkinlik sayfası + outputlag): 2 Oca 9–10 AM ET, x10 luck + bedava hediyeler (short2 + uzun listesi)
+- Kodlar:
+  - Dress to Impress `HAPPY2027` (2027 Balloons + 2027 Glasses + Star headpiece; beebom + DTI wiki + timesaver; wiki'ye göre 15 Oca'ya kadar) (short1 + uzun)
+  - Anime Incursions `MAJORAPOLOGY` (50 Reroll + 20K New Year Token; grup şart) (short1 + uzun), `DOOMSDAY!` (25 Reroll + 20 Stat Cube) (sadece uzun)
+  - Spear and Hatch `PARTY` (30 dk 2x Power + 2 Void Throw) (short1 + uzun), `ASCEND` ve `POTIONS` (15 dk 2x Luck + 2x Cash) (sadece uzun)
+  - Fuse a Spell `RELEASE` (3 roll + 15 dk 2x Coins), `TURTLEWAVE` (10 roll'luk Coins), `HOLLOWVIOLET` (15 dk 2x Luck) (oyunun kendi Roblox sayfası) (sadece short3)
+- Liste: Throw An Egg 2 Oca 9 AM ET, Steal An Egg biyom 2 Oca 10 AM ET, PS99 Update 109 2 Oca 12 PM ET, GaG güncelleme 2 Oca 4:30 PM ET
+- Yeni ikonlar: `glasses`, `spear`, `spellbook`
+- Takip adayları: DTI `HAPPYNEWYEAR27` (tek YouTube Short'u, verilmedi), Spear and Hatch `REALM` (ödül çelişkili), Fuse a Spell `JOINEDGROUP` + 31 Ara rozeti, Anime Guardians X `NEWYEAR` (3.000 Gem + 10 Season Ticket + 5.000 Gold; ödül yalnızca beebom'da), Anime Pixel Battle `NEWYEAR`, Throw An Egg `YINYANG` (ödül açıklanmadı), Calamity Update 1 (2 Oca 5:30 PM ET, tarih çelişkili; kod sistemi yok), Shinobi Origins Update 2 (10 Oca 1 PM ET), Volleyball Legends Update 103 (~2 Oca), Fish It `NEWYEARS27` (açıldığı doğrulanamadı)
+- Not: haber/kod siteleri bu oturumda doğrudan açılamadı (DNS engeli); arama alıntıları kullanıldı; kodlar oyunda denenmedi

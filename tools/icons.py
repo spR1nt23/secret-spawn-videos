@@ -954,6 +954,52 @@ def planet(size):
 ICONS.update(planet=planet)
 
 
+def glasses(size):
+    im, d = _canvas()
+    # party glasses with star lenses and sparks (own design)
+    def star(cx, cy, R1, R2):
+        return [(cx + (R1 if k % 2 == 0 else R2) * math.sin(k * math.pi / 5),
+                 cy - (R1 if k % 2 == 0 else R2) * math.cos(k * math.pi / 5)) for k in range(10)]
+    d.line(P([(200, 262), (256, 240), (312, 262)]), fill=OUT, width=46 * S, joint='curve')
+    d.line(P([(200, 262), (256, 240), (312, 262)]), fill=(255, 206, 70), width=20 * S, joint='curve')
+    for cx, c in ((136, (255, 100, 160)), (376, (90, 190, 255))):
+        poly(d, star(cx, 270, 128, 74), (255, 206, 70))
+        poly(d, star(cx, 272, 78, 44), c, w=10)
+    for x, y, c in ((256, 100, (255, 226, 110)), (180, 70, (110, 230, 160)), (336, 74, (255, 110, 160)),
+                    (256, 410, (90, 190, 255))):
+        ell(d, [x - 20, y - 20, x + 20, y + 20], c, w=9)
+    return _fin(im, size)
+
+
+def spear(size):
+    im, d = _canvas()
+    # diagonal spear with glowing tip (own design)
+    d.line(P([(70, 442), (330, 182)]), fill=OUT, width=62 * S)
+    d.line(P([(80, 432), (330, 182)]), fill=(176, 112, 62), width=34 * S)
+    poly(d, [(462, 50), (420, 230), (352, 236), (276, 160), (282, 92)], (150, 110, 255))
+    poly(d, [(462, 50), (352, 236), (314, 198)], (206, 180, 255), w=8)
+    d.line(P([(276, 176), (336, 236)]), fill=OUT, width=52 * S)
+    d.line(P([(282, 182), (330, 230)]), fill=(255, 206, 70), width=28 * S)
+    for x, y, c in ((150, 150, (255, 226, 110)), (380, 380, (110, 230, 160)), (90, 260, (255, 110, 160))):
+        ell(d, [x - 20, y - 20, x + 20, y + 20], c, w=9)
+    return _fin(im, size)
+
+
+def spellbook(size):
+    im, d = _canvas()
+    # closed spell book with a star on the cover (own design)
+    rrect(d, [92, 70, 420, 450], 30, (240, 232, 210))
+    rrect(d, [92, 70, 420, 408], 30, (112, 64, 200))
+    rrect(d, [92, 70, 156, 408], 22, (80, 40, 156), w=12)
+    pts = [(288 + (104 if k % 2 == 0 else 46) * math.sin(k * math.pi / 5),
+            240 - (104 if k % 2 == 0 else 46) * math.cos(k * math.pi / 5)) for k in range(10)]
+    poly(d, pts, (255, 206, 70))
+    return _fin(im, size)
+
+
+ICONS.update(glasses=glasses, spear=spear, spellbook=spellbook)
+
+
 if __name__ == '__main__':
     rows = (len(ICONS) + 6) // 7
     sheet = Image.new('RGBA', (300 * 7, 300 * rows), (60, 40, 90, 255))
