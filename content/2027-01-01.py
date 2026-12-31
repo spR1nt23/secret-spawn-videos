@@ -14,7 +14,7 @@
 #  Pet Simulator 99 New Year: player.one (starts Dec 31 12 PM ET), outputlag (until Jan 2 12 PM ET). Update 109 Jan 2, 11 AM CT = 12 PM ET: biggames.io.
 #  Grow a Garden: tree harvest "should be" Jan 1, 4:30 PM ET, Part 4 ends Jan 2 ~4 PM ET (outputlag); next update Jan 2, 4:30 PM ET (fandom wiki).
 #  Adopt Me +20% Gingerbread Jan 1 11:05 AM ET - Jan 4 10:45 AM ET, Winter Wagon Jan 4 - Jan 8: allthings.how, outputlag, mobstersdaily.
-#  Steal An Egg biome Jan 2, 10 AM ET: outputlag, allthings.how (an older event listing said Jan 1).
+#  Steal An Egg biome Jan 2, 10 AM ET: roblox.com game page ("Sat, Jan 2, 7:00 AM" PT), outputlag, gamertagmythras, gameful. Moved from Jan 1 on Dec 27; cached event page snippet still showed Jan 1.
 from palette import PAL, ACC  # noqa: F401
 
 SHORTS = {
