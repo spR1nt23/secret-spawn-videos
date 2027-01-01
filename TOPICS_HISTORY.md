@@ -606,3 +606,21 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Takip adayları: DTI `HAPPYNEWYEAR27` (tek YouTube Short'u, verilmedi), Spear and Hatch `REALM` (ödül çelişkili), Fuse a Spell `JOINEDGROUP` + 31 Ara rozeti, Anime Guardians X `NEWYEAR` (3.000 Gem + 10 Season Ticket + 5.000 Gold; ödül yalnızca beebom'da), Anime Pixel Battle `NEWYEAR`, Throw An Egg `YINYANG` (ödül açıklanmadı), Calamity Update 1 (2 Oca 5:30 PM ET, tarih çelişkili; kod sistemi yok), Shinobi Origins Update 2 (10 Oca 1 PM ET), Volleyball Legends Update 103 (~2 Oca), Fish It `NEWYEARS27` (açıldığı doğrulanamadı)
 - Not: haber/kod siteleri bu oturumda doğrudan açılamadı (DNS engeli); arama alıntıları kullanıldı; kodlar oyunda denenmedi
 - Tarih kontrolü (yayın öncesi, 31 Ara): Steal An Egg biyomu 2 Oca 10 AM ET doğrulandı. Resmî Roblox oyun sayfası özeti "Sat, Jan 2, 7:00 AM" (PT) gösteriyor; geliştirici 27 Ara'da 1 Oca'dan taşıdı (outputlag + gamertagmythras + gameful). Etkinlik sayfasının "1 Oca" özeti eski önbellek; saat dilimi farkı değil. Throw An Egg Into Space ayrı bir etkinlik: resmî etkinlik sayfası özeti 2 Oca 6–7 AM PT = 9–10 AM ET, üç rehber aynı. Videolar değişmedi
+
+## 2027-01-02
+- Panel yönlendirmesi: short1 kod Short'u (ilk karede "FREE 2027 FIREWORK CAR" + `HAPPYNEWYEAR2027`), short2 "2 günde biten bedavalar" Short'u, short3 tek oyunluk kod Short'u (Anime Guardians X, 11.000 Gem); uzun video "Roblox News Today: <A>, <B> & N New Codes" kalıbında
+- Steal An Egg kristal biyomu (takip; Roblox etkinlik sayfası + outputlag + eggstock + timesaver): 2 Oca 10 AM ET, parlayan kristalli mağara, yeni yumurta/pet; hız şartı ve oranlar açıklanmadı; liste 7 Oca'ya kadar (sadece uzun)
+- Grow a Garden sonraki güncelleme (takip; Roblox oyun sayfası 2 Oca 1:30 PM PT = 4:30 PM ET): içerik "Aquatic Event" + Aquatic Egg yalnızca fan wiki'de → "not confirmed" denildi (sadece uzun)
+- Blox Fruits son bedava meyveler (takip; player.one + endgametools + allthings.how): 4 saatte bir, son düşüş 3 Oca 8 PM ET, etkinlik 4 Oca 12 AM ET bitiyor (short2 + uzun)
+- Firecracker Sim (player.one + outputlag): New Year panosunda bedava 2027 firecracker, kişi başı 1, 3 Oca 5:55 PM ET'ye kadar (short2 + uzun listesi)
+- Adopt Me Christmas bitişi (takip; fandom wiki + outputlag + timesaver): 4 Oca 10:45 AM ET, Winter Wagon 8 Oca'ya kadar (short2 + uzun listesi)
+- Kodlar:
+  - Driving Empire `HAPPYNEWYEAR2027` (2027 Firework Car; geliştiricinin 31 Ara Discord duyurusunun alıntısı + beebom) (short1 + uzun)
+  - Pixel Odyssey `HAPPYNEWYEARS!` (10 Reroll + 3 Second Wind; Roblox oyun sayfası + ggrecon) (short1 + uzun)
+  - Power Lifters `MERRYCHRISTMAS` (15 Gene Roll + 15 Present; robloxden + destructoid + beebom) (sadece short1)
+  - Anime Guardians X `RELEASE` (5.000 Gem + 25 Trait Crystal + 25 Stat Reroll + 10 Season Ticket), `NEWYEAR` (3.000 Gem + 10 Season Ticket + 5.000 Gold), `REPLAY` (3.000 Gem + 15 Trait Crystal + 15 Stat Reroll + 20 Strawberry Shortcake) (short3 + uzun), `REROLL` (20 Trait Crystal + 20 Stat Reroll + 10 Stat Lock) (sadece uzun) (beebom + sportskeeda + clashiverse; level 5 şartı tek rehber)
+- Liste: Firecracker Sim 3 Oca, Blox Fruits son meyve 3 Oca, Adopt Me Christmas bitişi 4 Oca, DTI `HAPPY2027` bitişi 15 Oca
+- Yeni ikon yok
+- Takip adayları: Steal An Egg biyomunun gerçekten açılışı + hız şartı/petler, Grow a Garden 2 Oca güncellemesinin içeriği, Anime Guardians X `CAPSULE` (3 Hajun + 2 Christmas Capsule + 1 Super Lucky Potion) ve `EA`, Anime Bit Summoners `NEWYEARS2027` (2M Gem + 2M Gold + 100 Pet Egg, level 50; yalnızca ggrecon), SUPES `NEWYEAR2027` (level 5, ödül açıklanmadı) ve `15KLIKES` (çelişkili), Half Ragdoll `NEWYEAR2027` (25.000 Point; 1 Oca'da bitmiş olabilir), Shinobi Origins `20MVISITS` (2x Drop; süre çelişkili), +1 Samurai Adventure `THUESDAY` (10 Lucky Spin), DON'T BRAKE `2027`/`SHOOTER` (5.000'er Coin; yalnızca ggrecon), Build an Army `NEWYEARMAGIC`, Pet Simulator 99 Update 109 içeriği, Eat 1 Million Cookies Chapter 2 (2 Oca 12 PM ET), ban listeleri 29 Oca 2027
+- Verilmedi: Kizuna `GAKURANMOGGED`/`MBFORDELAY` (beebom "yeni" diyor ama oyunun kendi sitesi 3 Aralık'ta bitti gösteriyor)
+- Not: haber/kod siteleri bu oturumda doğrudan açılamadı (ağ izni yok); arama alıntıları kullanıldı; kodlar oyunda denenmedi
