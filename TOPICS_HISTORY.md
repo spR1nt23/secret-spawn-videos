@@ -624,3 +624,20 @@ Tarih, o setin 19:00 Short'unun günüdür (D). Aynı setin 01:00 ve 03:00 Short
 - Takip adayları: Steal An Egg biyomunun gerçekten açılışı + hız şartı/petler, Grow a Garden 2 Oca güncellemesinin içeriği, Anime Guardians X `CAPSULE` (3 Hajun + 2 Christmas Capsule + 1 Super Lucky Potion) ve `EA`, Anime Bit Summoners `NEWYEARS2027` (2M Gem + 2M Gold + 100 Pet Egg, level 50; yalnızca ggrecon), SUPES `NEWYEAR2027` (level 5, ödül açıklanmadı) ve `15KLIKES` (çelişkili), Half Ragdoll `NEWYEAR2027` (25.000 Point; 1 Oca'da bitmiş olabilir), Shinobi Origins `20MVISITS` (2x Drop; süre çelişkili), +1 Samurai Adventure `THUESDAY` (10 Lucky Spin), DON'T BRAKE `2027`/`SHOOTER` (5.000'er Coin; yalnızca ggrecon), Build an Army `NEWYEARMAGIC`, Pet Simulator 99 Update 109 içeriği, Eat 1 Million Cookies Chapter 2 (2 Oca 12 PM ET), ban listeleri 29 Oca 2027
 - Verilmedi: Kizuna `GAKURANMOGGED`/`MBFORDELAY` (beebom "yeni" diyor ama oyunun kendi sitesi 3 Aralık'ta bitti gösteriyor)
 - Not: haber/kod siteleri bu oturumda doğrudan açılamadı (ağ izni yok); arama alıntıları kullanıldı; kodlar oyunda denenmedi
+
+## 2027-01-03
+- Panel yönlendirmesi: short1 tek oyunluk kod Short'u (ilk karede "100,000 FREE GEMS" + `MASKSANDREAPERS`), short2 "bedava sınırlı olta nasıl alınır" Short'u (Fisch), short3 3 oyun 3 kod (RIVALS Skin Ticket ilk karede); uzun video "Roblox News Today: <A>, <B> & N New Codes" kalıbında
+- Fisch New Year 2027 (Fisch X hesabı + cixgaming + games.gg + techwiser): Moosewood iskelesinde Boomer'ın 7 görevi → bedava sınırlı Countdown Caster oltası, New Year Nessie; 9 Oca 12 PM ET'ye kadar (short2 + uzun)
+- Anime Pixel Legends "Enter the Red Gate" (Roblox oyun sayfası + outputlag + abusetime): 2 Oca 11 AM ET, liste 16 Oca'ya kadar, içerik açıklanmadı; Aralık'ın en çok oynanan oyunu (endgametools ~814.000 ortalama; rostats da 1. gösteriyor) (sadece uzun)
+- RIVALSMAS bitişi (takip): 8 Oca 9 PM ET, Crystal'lar etkinlikle siliniyor, günde 1 düello = 1 Advent Key (sadece uzun)
+- Kodlar:
+  - Anime Pixel Legends (level 25) `MASKSANDREAPERS` (100.000 Gem + 1.500 Awakening Stone), `MERRYCHRISTMAS` (250.000 Gem + 25.000 Ore + 2.500 Crest Token), `CONTRACTQUEEN` (50.000 Gem + 500 Crest Token) (short1 + uzun), `PIXELMAS` (50.000 Gem + 15.000 Ore + 500 Crest Token) (sadece uzun) (mmoculture yalnızca `CONTRACTQUEEN`'i listeliyor; 2 Oca güncellemesiyle eskiler kapanabilir)
+  - Fisch `Happy2027` (2.027 Coin + 27 Firework + 27 Firecracker + 500 Peppermint + 2027 unvanı; level 25+; 9 Oca'ya kadar) (short2 + uzun)
+  - RIVALS `HAPPYHOLIDAYSEVERYONEEE` (1 Skin Ticket; geliştirici takibi şart; sonda 3 E) (short3 + uzun)
+  - Thrift Off `HAPPY2027` (2.027 Cash) (short3 + uzun), `3WEEKS` (1.000 Cash + Strawberry Cake Bag) (sadece uzun) (resmi Thrift Alchemy topluluk gönderisi; 7 Oca'ya kadar)
+  - Build an AI `80KCCU` (avatarının mermer heykeli) (short3 + uzun)
+- Liste: Thrift Off kodları 7 Oca, RIVALSMAS 8 Oca, Sol's RNG son ana Ado konseri 9 Oca 3:10 AM ET, Fisch oltası 9 Oca 12 PM ET
+- Yeni ikonlar: `rod`, `statue`
+- Takip adayları: Anime Pixel Legends Red Gate içeriği + yeni kodları, 99 Nights "The Snow is Melting" (2 Oca 1:30 PM ET; verilmedi), Steal An Egg kristal biyomu petleri, Anime Incursions Update 1.0 (2 Oca 12 PM ET) + `NEWYEARS!`/`GILGBUFF`/`DOOMNERF`, Calamity Update 1, Build an AI `40KCCU` (2 GPU Crate)/`20KCCU`, Thrift Off `GOLDENHOUR`/`MERRYTHRIFT`, Link Start `SKILLTREE` (5 Race Reroll; yalnızca beebom), The Forge `34BBH65F` (ödül belirsiz), RENPO `HAPPYNEWYEARS` (tek kaynak, 5 Oca'ya kadar), Volleyball Legends Update 103 kodları (çelişkili), RIVALS ENC 2027 elemeleri (22 Oca'ya kadar), ban listeleri 29 Oca 2027
+- Verilmedi: Fisch `ImSoGreen`/`ImSoRed` (resmî wiki'ye göre 31 Ara'da bitti, bazı listeler hâlâ çalışıyor diyor)
+- Not: haber/kod siteleri bu oturumda doğrudan açılamadı (ağ izni yok); arama alıntıları kullanıldı; kodlar oyunda denenmedi

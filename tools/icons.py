@@ -1000,6 +1000,40 @@ def spellbook(size):
 ICONS.update(glasses=glasses, spear=spear, spellbook=spellbook)
 
 
+def rod(size):
+    im, d = _canvas()
+    # fishing rod with a spark tip, line and bobber (own design)
+    d.line(P([(70, 446), (350, 86)]), fill=OUT, width=50 * S)
+    d.line(P([(76, 438), (350, 86)]), fill=(255, 176, 60), width=26 * S)
+    d.line(P([(64, 454), (150, 343)]), fill=OUT, width=70 * S)
+    d.line(P([(70, 446), (144, 351)]), fill=(120, 70, 210), width=44 * S)
+    ell(d, [150, 286, 236, 372], (110, 210, 255))
+    ell(d, [180, 316, 206, 342], (255, 255, 255), w=6)
+    d.line(P([(350, 86), (404, 290)]), fill=OUT, width=12 * S)
+    ell(d, [352, 286, 460, 394], (240, 70, 80))
+    d.pieslice(B([352, 286, 460, 394]), 180, 360, fill=(255, 255, 255), outline=OUT, width=12 * S)
+    pts = [(350 + (62 if k % 2 == 0 else 26) * math.sin(k * math.pi / 5),
+            88 - (62 if k % 2 == 0 else 26) * math.cos(k * math.pi / 5)) for k in range(10)]
+    poly(d, pts, (255, 226, 80), w=10)
+    return _fin(im, size)
+
+
+def statue(size):
+    im, d = _canvas()
+    # marble bust on a pedestal (generic figure, own design)
+    rrect(d, [110, 392, 402, 462], 14, (150, 156, 184))
+    rrect(d, [150, 344, 362, 404], 10, (196, 202, 224))
+    poly(d, [(128, 346), (152, 262), (222, 232), (290, 232), (360, 262), (384, 346)], (226, 230, 244))
+    rrect(d, [222, 190, 290, 262], 12, (204, 210, 230))
+    ell(d, [172, 52, 340, 226], (238, 241, 250))
+    d.line(P([(286, 78), (268, 116), (296, 142)]), fill=(150, 156, 184), width=9 * S)
+    d.line(P([(190, 300), (214, 326)]), fill=(150, 156, 184), width=9 * S)
+    return _fin(im, size)
+
+
+ICONS.update(rod=rod, statue=statue)
+
+
 if __name__ == '__main__':
     rows = (len(ICONS) + 6) // 7
     sheet = Image.new('RGBA', (300 * 7, 300 * rows), (60, 40, 90, 255))
